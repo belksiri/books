@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Sources by chapter — Volume 2</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+<main class="wrap" style="padding-block:32px"><p><a href="../">← WordPress, Step by Step</a></p>
+
+<section id="volume-2-secure-your-wordpress-site-sources-by-chapter"
+class="level1">
+<h1>Volume 2 — Secure Your WordPress Site — Sources by Chapter</h1>
+<p><em>WordPress, Step by Step, 2027 Edition (documents WordPress
+7.1.5). November 30, 2026. Legal sources carry their
+<strong>Jurisdiction</strong>.</em></p>
+<hr />
+<section
+id="volume-2-front-matter-title-page-contents-foreword-how-to-use-this-book"
+class="level2">
+<h2>Volume 2 — Front Matter (Title Page, Contents, Foreword, How to Use
+This Book)</h2>
+<ul>
+<li>Documentation IP ranges cited in “Personal data and secrets”:
+<ul>
+<li>RFC 5737, <em>IPv4 Address Blocks Reserved for Documentation</em> —
+<a href="https://www.rfc-editor.org/rfc/rfc5737"
+class="uri">https://www.rfc-editor.org/rfc/rfc5737</a> — supports
+192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24.</li>
+<li>RFC 3849, <em>IPv6 Address Prefix Reserved for Documentation</em> —
+<a href="https://www.rfc-editor.org/rfc/rfc3849"
+class="uri">https://www.rfc-editor.org/rfc/rfc3849</a> — supports
+2001:db8::/32.</li>
+</ul></li>
+</ul>
+<p>Hosting and Windows pass (sources read November 30, 2026): -
+<strong>Microsoft Learn, “Get-FileHash
+(Microsoft.PowerShell.Utility)”</strong> — <a
+href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash"
+class="uri">https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash</a>
+— Supports “Download the kit”: SHA256 is the default algorithm; output
+fields Algorithm, Hash (capital hexadecimal), Path.</p>
+<hr />
+</section>
+<section id="workshop-0-pick-up-the-site-from-volume-1" class="level2">
+<h2>Workshop 0 — Pick Up the Site from Volume 1</h2>
+<p>Supporting documentation (for the labels to verify): - Local
+documentation (WP Engine), home — <a
+href="https://localwp.com/help-docs/"
+class="uri">https://localwp.com/help-docs/</a> — cloning, import of a
+site archive, Mailpit (labels [LOCAL TEST]). - WordPress.org
+documentation, <em>Roles and Capabilities</em> — <a
+href="https://wordpress.org/documentation/article/roles-and-capabilities/"
+class="uri">https://wordpress.org/documentation/article/roles-and-capabilities/</a>
+— Administrator, Editor, Subscriber. - WordPress.org documentation,
+<em>Managing Plugins</em> — <a
+href="https://wordpress.org/documentation/article/manage-plugins/"
+class="uri">https://wordpress.org/documentation/article/manage-plugins/</a>
+— uploading and activating a plugin from a .zip file. - WordPress.org
+documentation, <em>Settings Discussion Screen</em> — <a
+href="https://wordpress.org/documentation/article/settings-discussion-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-discussion-screen/</a>
+— closing comments on North Branch.</p>
+<p>Hosting and Windows pass (sources read November 30, 2026): -
+<strong>Microsoft Support, “Delete a file”</strong> — <a
+href="https://support.microsoft.com/en-us/office/collab-files/delete-a-file"
+class="uri">https://support.microsoft.com/en-us/office/collab-files/delete-a-file</a>
+— Supports §0.3/§0.4 (Windows): Windows key + E opens File Explorer.</p>
+<hr />
+</section>
+<section id="chapter-1-why-even-a-small-site-is-targeted"
+class="level2">
+<h2>Chapter 1 — Why Even a Small Site Is Targeted</h2>
+<ul>
+<li><strong>GDPR, Article 33</strong> (notification of a personal data
+breach to the supervisory authority), Regulation (EU) 2016/679, official
+English text on EUR-Lex — <a
+href="https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+class="uri">https://eur-lex.europa.eu/eli/reg/2016/679/oj</a> — supports
+the §1.1 box (notify without undue delay and, where feasible, within 72
+hours, unless the breach is unlikely to result in a risk).
+<strong>Jurisdiction:</strong> European Union and EEA. Status:
+paraphrase checked on November 30, 2026 against the official English
+text (OJ L 119, 4.5.2016), as for Chapter 12.</li>
+<li><strong>UK GDPR and the ICO</strong> (“Outside the EU” box) —
+Information Commissioner’s Office — <a href="https://ico.org.uk/"
+class="uri">https://ico.org.uk/</a> — <strong>Jurisdiction:</strong>
+United Kingdom. Cited only as a pointer; no rule stated: the reader is
+sent to the regulator’s official site (advice, not a pending
+check).</li>
+<li><strong>CNIL</strong> (example of a supervisory authority, France) —
+<a href="https://www.cnil.fr/" class="uri">https://www.cnil.fr/</a> —
+<strong>Jurisdiction:</strong> France.</li>
+<li>RFC 5737, <em>IPv4 Address Blocks Reserved for Documentation</em> —
+<a href="https://www.rfc-editor.org/rfc/rfc5737"
+class="uri">https://www.rfc-editor.org/rfc/rfc5737</a> — the IP
+addresses of the fictional log (F1.1) and exercise.</li>
+<li>WordPress.org developer documentation, <code>wp-login.php</code> /
+login flow — <a
+href="https://developer.wordpress.org/reference/files/wp-login.php/"
+class="uri">https://developer.wordpress.org/reference/files/wp-login.php/</a>
+— supports the annotation “refused login redisplays the form (200),
+successful login redirects (302)” Observed on the English lab site
+(WordPress 7.1.5, November 30, 2026): <code>/?author=1</code> → 301;
+refused login 200; successful login 302.</li>
+<li>WordPress.org documentation, <em>Author Templates</em> — <a
+href="https://developer.wordpress.org/themes/basics/template-hierarchy/"
+class="uri">https://developer.wordpress.org/themes/basics/template-hierarchy/</a>
+— author archive URLs (<code>/?author=1</code> →
+<code>/author/&lt;nicename&gt;/</code>) Observed on the English lab site
+(WordPress 7.1.5, November 30, 2026): <code>/?author=1</code> → 301;
+refused login 200; successful login 302.</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-2-the-main-ways-in" class="level2">
+<h2>Chapter 2 — The Main Ways In</h2>
+<ul>
+<li>WordPress.org documentation, <em>Roles and Capabilities</em> — <a
+href="https://wordpress.org/documentation/article/roles-and-capabilities/"
+class="uri">https://wordpress.org/documentation/article/roles-and-capabilities/</a>
+— what an Administrator, Editor, Subscriber can do (§2.2, §2.6).</li>
+<li>WordPress.org documentation, <em>Settings General Screen</em> — <a
+href="https://wordpress.org/documentation/article/settings-general-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-general-screen/</a>
+— Membership / Anyone can register / New User Default Role (§2.6).</li>
+<li>WordPress.org documentation, <em>Managing Plugins</em> — <a
+href="https://wordpress.org/documentation/article/manage-plugins/"
+class="uri">https://wordpress.org/documentation/article/manage-plugins/</a>
+— plugin list, deactivated plugins remain installed (§2.3).</li>
+<li>WordPress.org documentation, <em>Dashboard Updates Screen</em> — <a
+href="https://wordpress.org/documentation/article/dashboard-updates-screen/"
+class="uri">https://wordpress.org/documentation/article/dashboard-updates-screen/</a>
+— Updates screen sections (§2.3, §2.4).</li>
+<li>WordPress.org Plugin Directory — <a
+href="https://wordpress.org/plugins/"
+class="uri">https://wordpress.org/plugins/</a> — plugin pages show last
+update and “Tested up to” (§2.3).</li>
+<li>WordPress.org developer documentation, <em>Editing
+wp-config.php</em> (DISALLOW_FILE_EDIT) — <a
+href="https://developer.wordpress.org/advanced-administration/wordpress/wp-config/"
+class="uri">https://developer.wordpress.org/advanced-administration/wordpress/wp-config/</a>
+— file editor mentioned in §2.6, treated in Chapter 8.</li>
+<li>WordPress.org documentation, <em>Hardening WordPress</em> — <a
+href="https://developer.wordpress.org/advanced-administration/security/hardening/"
+class="uri">https://developer.wordpress.org/advanced-administration/security/hardening/</a>
+— general background for the ways in (hosting, file access,
+database).</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-3-audit-your-wordpress-site-and-set-priorities"
+class="level2">
+<h2>Chapter 3 — Audit Your WordPress Site and Set Priorities</h2>
+<ul>
+<li>WordPress.org documentation, <em>Dashboard Updates Screen</em> — <a
+href="https://wordpress.org/documentation/article/dashboard-updates-screen/"
+class="uri">https://wordpress.org/documentation/article/dashboard-updates-screen/</a>
+— WordPress version and pending updates (§3.3).</li>
+<li>WordPress.org developer documentation, <em>Application
+Passwords</em> — <a
+href="https://make.wordpress.org/core/2020/11/05/application-passwords-integration-guide/"
+class="uri">https://make.wordpress.org/core/2020/11/05/application-passwords-integration-guide/</a>
+— application passwords shown once at creation, listed by name in the
+profile (§3.4).</li>
+<li>WordPress.org documentation, <em>Users Screen</em> — <a
+href="https://wordpress.org/documentation/article/users-screen/"
+class="uri">https://wordpress.org/documentation/article/users-screen/</a>
+— columns of the Users list; no last-login column (§3.4).</li>
+<li>WordPress.org documentation, <em>Plugins Screen</em> / auto-updates
+— <a
+href="https://wordpress.org/documentation/article/plugins-themes-auto-updates/"
+class="uri">https://wordpress.org/documentation/article/plugins-themes-auto-updates/</a>
+— auto-updates column (§3.5); label <strong>Automatic Updates</strong>
+verified in the WordPress 7.1.5 source and on the lab.</li>
+<li>WordPress.org Plugin Directory — <a
+href="https://wordpress.org/plugins/"
+class="uri">https://wordpress.org/plugins/</a> — last update, “Tested up
+to” (§3.5, exercise).</li>
+<li>ICANN Lookup (RDAP) — <a href="https://lookup.icann.org/"
+class="uri">https://lookup.icann.org/</a> — public domain lookup showing
+registrar and expiry date (§3.4).</li>
+<li>RFC 9083, <em>JSON Responses for the Registration Data Access
+Protocol (RDAP)</em> — <a href="https://www.rfc-editor.org/rfc/rfc9083"
+class="uri">https://www.rfc-editor.org/rfc/rfc9083</a> — what RDAP is
+(§3.4).</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-4-back-up-and-restore" class="level2">
+<h2>Chapter 4 — Back Up and Restore</h2>
+<ul>
+<li><strong>WordPress Developer Resources, Advanced Administration,
+“WordPress Backups”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/security/backup/"
+class="uri">https://developer.wordpress.org/advanced-administration/security/backup/</a>
+— Supports §4.1 and §4.2: a WordPress site is made of files and a
+database, both of which must be backed up; keep copies in more than one
+place, including off the server.</li>
+<li><strong>WordPress.org Plugin Directory, “Forminator”</strong> — <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> — Background
+for §4.7, question 2 (exporting submissions); Forminator 1.58.6 source:
+CSV export; no import of its own submissions (importers only from
+Contact Form 7 / Flamingo / CFDB7, Gravity Forms, Ninja Forms).</li>
+</ul>
+<p>Hosting and Windows pass (sources read November 30, 2026): -
+<strong>Microsoft Support, “Delete a file”</strong> — <a
+href="https://support.microsoft.com/en-us/office/collab-files/delete-a-file"
+class="uri">https://support.microsoft.com/en-us/office/collab-files/delete-a-file</a>
+— Supports §4.5, step 6 (Windows): Windows key + E opens File Explorer;
+a file deleted from the hard disk goes to the Recycle Bin. Local’s own
+folder command stays [LOCAL TEST] (E-3, L2-04): no official Local help
+page found that names it.</p>
+<hr />
+</section>
+<section id="chapter-5-secure-accounts-and-access" class="level2">
+<h2>Chapter 5 — Secure Accounts and Access</h2>
+<ul>
+<li><strong>WordPress Documentation, “Roles and Capabilities”</strong> —
+<a
+href="https://wordpress.org/documentation/article/roles-and-capabilities/"
+class="uri">https://wordpress.org/documentation/article/roles-and-capabilities/</a>
+— Supports §5.1 and §5.2: what Administrator, Editor, and Subscriber can
+do (least privilege applied to the five accounts).</li>
+<li><strong>Make WordPress Core, “Application Passwords: Integration
+Guide” (2020)</strong> — <a
+href="https://make.wordpress.org/core/2020/11/05/application-passwords-integration-guide/"
+class="uri">https://make.wordpress.org/core/2020/11/05/application-passwords-integration-guide/</a>
+— Supports §5.7: application passwords let a program authenticate
+without the interactive login (and so without the second factor added by
+a plugin).</li>
+<li><strong>IETF RFC 6238, “TOTP: Time-Based One-Time Password
+Algorithm”</strong> — <a href="https://www.rfc-editor.org/rfc/rfc6238"
+class="uri">https://www.rfc-editor.org/rfc/rfc6238</a> — Supports §5.6
+(six-digit code changing every 30 seconds) and the troubleshooting tip
+about clock drift between phone and computer.</li>
+<li><strong>WordPress.org Plugin Directory, “Forminator”</strong> — <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> — Supports
+§5.4: email notifications per form. Whether several notifications per
+form and per-account submission permissions exist in the installed
+version was observed on the English lab site (November 30, 2026): two
+notifications generated on one submission; <strong>Permissions</strong>
+› <strong>Specific User</strong> › <strong>Submissions</strong> opens
+submissions only.</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-6-update-and-control-your-plugins" class="level2">
+<h2>Chapter 6 — Update and Control Your Plugins</h2>
+<ul>
+<li><strong>WordPress Documentation, “Manage Plugins”</strong> — <a
+href="https://wordpress.org/documentation/article/manage-plugins/"
+class="uri">https://wordpress.org/documentation/article/manage-plugins/</a>
+— Supports §6.2: deactivating versus deleting a plugin; deletion removes
+the plugin’s files (and some plugins remove their data).</li>
+<li><strong>WordPress Documentation, “Plugins and Themes
+Auto-Updates”</strong> — <a
+href="https://wordpress.org/documentation/article/plugins-themes-auto-updates/"
+class="uri">https://wordpress.org/documentation/article/plugins-themes-auto-updates/</a>
+— Supports §6.5: per-plugin automatic updates enabled from the Plugins
+screen. Column and link labels verified in the WordPress 7.1.5 source
+and on the lab.</li>
+<li><strong>WordPress Documentation, “Dashboard Updates Screen”</strong>
+— <a
+href="https://wordpress.org/documentation/article/dashboard-updates-screen/"
+class="uri">https://wordpress.org/documentation/article/dashboard-updates-screen/</a>
+— Supports §6.3 and §6.4: the Updates screen (WordPress version,
+plugins, themes, translations).</li>
+<li><strong>WordPress Developer Resources, Plugin Handbook, “Detailed
+Plugin Guidelines”</strong> — <a
+href="https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/"
+class="uri">https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/</a>
+— Background for §6.1: plugins in the official directory, and
+closure/removal from it. Closure notice wording: see the next
+entry.</li>
+<li><strong>WordPress Developer Resources, Plugin Handbook, “Alerts and
+Warnings”</strong> — <a
+href="https://developer.wordpress.org/plugins/wordpress-org/alerts-and-warnings/"
+class="uri">https://developer.wordpress.org/plugins/wordpress-org/alerts-and-warnings/</a>
+— Supports §6.1: “This plugin was closed on February 7, 2018 and is no
+longer available for download.” (read November 30, 2026).</li>
+<li><strong>WordPress Developer Resources, Plugin Handbook,
+“Shortcodes”</strong> — <a
+href="https://developer.wordpress.org/plugins/shortcodes/"
+class="uri">https://developer.wordpress.org/plugins/shortcodes/</a> —
+Supports §6.2: what a shortcode is (a word in square brackets inside
+content).</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-7-secure-your-hosting-domain-and-https"
+class="level2">
+<h2>Chapter 7 — Secure Your Hosting, Domain, and HTTPS</h2>
+<ul>
+<li><strong>ICANN, “EPP Status Codes: What Do They Mean, and Why Should
+I Know?”</strong> — <a
+href="https://www.icann.org/resources/pages/epp-status-codes-2014-06-16-en"
+class="uri">https://www.icann.org/resources/pages/epp-status-codes-2014-06-16-en</a>
+— Supports §7.5: the registrar-set status
+<code>clientTransferProhibited</code> tells the registry to reject
+transfers of the domain to another registrar (the “transfer lock”).
+Change-of-registrant procedures: see the next entry.</li>
+<li><strong>ICANN, “Transfer Policy”</strong> — <a
+href="https://www.icann.org/resources/pages/transfer-policy-2016-06-01-en"
+class="uri">https://www.icann.org/resources/pages/transfer-policy-2016-06-01-en</a>
+— Supports §7.5: Section II, “Inter-Registrant Transfer (Change of
+Registrant)”, including a 60-day inter-registrar transfer lock after a
+change of registrant; ICANN notes an updated version published in
+February 2024 (read November 30, 2026). The reader is told to follow the
+registrar’s and registry’s current rules.</li>
+<li><strong>WordPress Developer Resources, Advanced Administration,
+“HTTPS”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/security/https/"
+class="uri">https://developer.wordpress.org/advanced-administration/security/https/</a>
+— Background for §7.6: why WordPress should run over HTTPS, admin over
+SSL.</li>
+<li><strong>MDN Web Docs, “Mixed content”</strong> — <a
+href="https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content"
+class="uri">https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content</a>
+— Supports §7.6: definition of mixed content (HTTP resources on an HTTPS
+page) and the warnings shown in the browser’s developer console.</li>
+<li><strong>Local, “SSL in Local”</strong> — <a
+href="https://localwp.com/help-docs/ssl/"
+class="uri">https://localwp.com/help-docs/ssl/</a> — Supports §7.8:
+Local’s <strong>SSL</strong> section and <strong>Trust</strong> button
+on the site Overview; manual trust needed on recent macOS versions.</li>
+</ul>
+<p>Hosting and Windows pass (sources read November 30, 2026): -
+<strong>ICANN, “FAQs for Registrants: Domain Name Renewals and
+Expiration”</strong> — <a
+href="https://www.icann.org/resources/pages/domain-name-renewal-expiration-faqs-2018-12-07-en"
+class="uri">https://www.icann.org/resources/pages/domain-name-renewal-expiration-faqs-2018-12-07-en</a>
+— Supports §7.5 (Renewal): registrars send renewal reminders about one
+month and one week before expiration; keep contact details current; most
+registrars offer auto-renewal, keep payment information up to date;
+contact the registrar if unsure of the expiration date; website and
+email stop with the domain. - <strong>ICANN, “EPP Status Codes”</strong>
+(entry above) — also supports the outside check of §7.5: a WHOIS lookup
+(InterNIC or the registrar’s site) lists the status codes,
+<code>clientTransferProhibited</code> included. - <strong>Let’s Encrypt,
+“FAQ”</strong> — <a href="https://letsencrypt.org/docs/faq/"
+class="uri">https://letsencrypt.org/docs/faq/</a> — Supports §7.6:
+default certificates valid 90 days, routine renewal (about every 60
+days); hosting providers may integrate issuance. - <strong>Chrome for
+Developers, “Security panel”</strong> — <a
+href="https://developer.chrome.com/docs/devtools/security"
+class="uri">https://developer.chrome.com/docs/devtools/security</a> —
+Supports §7.6: <strong>Security</strong> › Overview › <strong>View
+certificate</strong>; non-secure origins of a mixed-content page. -
+<strong>Chrome for Developers, “Console overview”</strong> — <a
+href="https://developer.chrome.com/docs/devtools/console"
+class="uri">https://developer.chrome.com/docs/devtools/console</a> —
+Supports §7.6: the <strong>Console</strong> tab where mixed-content
+warnings appear. - <strong>MDN Web Docs, “Mixed content”</strong> (entry
+above) — read again: browsers auto-upgrade images, audio, and video to
+HTTPS and block other mixed requests (scripts, stylesheets, iframes,
+fetch); the developer console shows a warning when content is upgraded
+or blocked. §7.6 rewritten accordingly. - <strong>WordPress Advanced
+Administration, “HTTPS”</strong> (entry above) — read again: WordPress
+works over HTTPS when a certificate is installed on the server; redirect
+from HTTP is a server rule. Result: every hosting, domain, and email
+step of Chapter 7 is a documented path; no [HOSTING TEST] marker remains
+in the chapter (F7.1 and F7.2 become diagrams).</p>
+<hr />
+</section>
+<section id="chapter-8-protect-files-configuration-and-the-database"
+class="level2">
+<h2>Chapter 8 — Protect Files, Configuration, and the Database</h2>
+<ul>
+<li><strong>WordPress Developer Resources, Advanced Administration,
+“Editing wp-config.php”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/wordpress/wp-config/"
+class="uri">https://developer.wordpress.org/advanced-administration/wordpress/wp-config/</a>
+— Supports §8.2 and §8.9: role of <code>wp-config.php</code> (database
+connection details) and <code>$table_prefix</code>. Its sample shows an
+end-of-editing comment line; the exact text in a 7.2 install remains
+[LOCAL TEST].</li>
+<li><strong>WordPress Developer Resources, Advanced Administration,
+“Hardening WordPress”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/security/hardening/"
+class="uri">https://developer.wordpress.org/advanced-administration/security/hardening/</a>
+— Supports §8.4 (“Disable File Editing”,
+<code>DISALLOW_FILE_EDIT</code>), §8.6 (file permissions), §8.9
+(changing the table prefix as “security through obscurity”).</li>
+<li><strong>WordPress Developer Resources, Advanced Administration,
+“Debugging in WordPress”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/"
+class="uri">https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/</a>
+— Supports §8.5: <code>WP_DEBUG</code>, <code>WP_DEBUG_LOG</code>
+(writes <code>wp-content/debug.log</code> by default, also accepts a
+custom file path), <code>WP_DEBUG_DISPLAY</code>.</li>
+<li><strong>WordPress Developer Resources, Advanced Administration,
+“Changing File Permissions”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/server/file-permissions/"
+class="uri">https://developer.wordpress.org/advanced-administration/server/file-permissions/</a>
+— Supports §8.6: typical 644 (files) / 755 (folders), stricter values
+recommended for <code>wp-config.php</code>; the host’s documentation
+still takes precedence (values per host: the host’s documentation,
+looked up by the reader). Read on November 30, 2026: folders 755 or 750,
+files 644 or 640, <code>wp-config.php</code> 440 or 400 on shared
+hosting with suexec.</li>
+<li><strong>WordPress.org secret-key service</strong> — <a
+href="https://api.wordpress.org/secret-key/1.1/salt/"
+class="uri">https://api.wordpress.org/secret-key/1.1/salt/</a> —
+Supports §8.7 step 1: returns a fresh set of eight <code>define()</code>
+lines (four keys, four salts) on each request. Other effects settled
+from WordPress 7.1.5 and Two Factor 0.17.0 sources (reset keys and
+application passwords hashed with <code>wp_fast_hash()</code>,
+independent of the salts; Two Factor data untouched).</li>
+<li><strong>WordPress Developer Resources, “XML-RPC”</strong> — <a
+href="https://developer.wordpress.org/apis/xml-rpc/"
+class="uri">https://developer.wordpress.org/apis/xml-rpc/</a> —
+Background for §8.8: WordPress’s XML-RPC API for remote publishing. Uses
+settled from <code>wp-includes/class-wp-xmlrpc-server.php</code>
+(<code>wp.*</code>, <code>blogger.*</code>, <code>metaWeblog.*</code>,
+<code>pingback.ping</code>); the response after blocking is a 403 (AIOS
+source; RFC 9110), see the hosting and Windows pass below.</li>
+</ul>
+<p>Hosting and Windows pass (sources read November 30, 2026): -
+<strong>WordPress Advanced Administration, “wp-config.php”</strong>
+(entry above) — read again: the file sits at the root of the WordPress
+installation; <code>DISALLOW_FILE_EDIT</code>; default log
+<code>/wp-content/debug.log</code>; logs in publicly accessible
+locations are a risk, put them above the public root if possible (§8.2,
+§8.5). - <strong>WordPress Advanced Administration, “Hardening
+WordPress”</strong> (entry above) — read again:
+<code>wp-config.php</code> may be moved one directory above the
+installation (§8.2). - <strong>WordPress Advanced Administration,
+“Debugging in WordPress”</strong> (entry above) — read again:
+<code>WP_DEBUG_LOG</code> accepts a file path;
+<code>WP_DEBUG_DISPLAY</code> false hides errors; debug tools not for
+live sites (§8.5). - <strong>WordPress Advanced Administration,
+“Changing File Permissions”</strong> (entry above) — read again:
+directories 755 or 750, files 644 or 640, <code>wp-config.php</code> 440
+or 400; FTP clients’ “chmod” / “File Permissions”; never 777 for
+directories (§8.6). The page does not cover Windows. - <strong>WordPress
+Advanced Administration, “Creating a Database”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/before-install/creating-database/"
+class="uri">https://developer.wordpress.org/advanced-administration/before-install/creating-database/</a>
+— Supports §8.10, Prepare step 2: databases and database users with
+their passwords are managed in the hosting panel (examples: cPanel,
+Plesk); host requirements vary. - <strong>WordPress Advanced
+Administration, “Common WordPress Errors”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/wordpress/common-errors/"
+class="uri">https://developer.wordpress.org/advanced-administration/wordpress/common-errors/</a>
+— Supports §8.10: “Error establishing a database connection” is usually
+a mismatch with <code>wp-config.php</code> (name, user, password, host).
+- <strong>WordPress Advanced Administration, “Brute Force
+Attacks”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/security/brute-force/"
+class="uri">https://developer.wordpress.org/advanced-administration/security/brute-force/</a>
+— Supports §8.8: “If you don’t use XML-RPC, disable it”; restrict it and
+rate-limit it at the WAF. - <strong>WordPress.org documentation, “FAQ My
+site was hacked”</strong> — <a
+href="https://wordpress.org/documentation/article/faq-my-site-was-hacked/"
+class="uri">https://wordpress.org/documentation/article/faq-my-site-was-hacked/</a>
+— Supports §8.10: change the database user’s password, and put it in
+<code>wp-config.php</code> too. - <strong>PHP Manual, “Runtime
+Configuration” (Errors and Logging)</strong> — <a
+href="https://www.php.net/manual/en/errorfunc.configuration.php"
+class="uri">https://www.php.net/manual/en/errorfunc.configuration.php</a>
+— Supports §8.5: <code>display_errors</code> “should never be used on
+production systems”; use <code>log_errors</code> instead; settings
+changeable at several levels (INI_ALL). - <strong>RFC 9110, HTTP
+Semantics, §15.5.4 “403 Forbidden”</strong> — <a
+href="https://www.rfc-editor.org/rfc/rfc9110#name-403-forbidden"
+class="uri">https://www.rfc-editor.org/rfc/rfc9110#name-403-forbidden</a>
+— Supports §8.8: the server understood the request but refuses to
+fulfill it. - <strong>Microsoft Learn, “Access Control Lists”</strong> —
+<a
+href="https://learn.microsoft.com/en-us/windows/win32/secauthz/access-control-lists"
+class="uri">https://learn.microsoft.com/en-us/windows/win32/secauthz/access-control-lists</a>
+— Supports §8.6 (Local on Windows): Windows controls access to files
+with access control lists, not three-digit permissions. -
+<strong>Microsoft Learn, “Manually register devices with Windows
+Autopilot”</strong> — <a
+href="https://learn.microsoft.com/en-us/autopilot/add-devices"
+class="uri">https://learn.microsoft.com/en-us/autopilot/add-devices</a>
+— Supports the Prerequisites: “Use a plain-text editor such as Notepad”
+to edit a text file. - Source (SRC): AIOS 5.5.1,
+<code>classes/firewall/rule/rules/general/rule-block-xmlrpc.php</code>
+and
+<code>classes/firewall/rule/actions/action-forbid-and-exit-trait.php</code>
+(403 then exit, before WordPress loads); WordPress 7.1.5,
+<code>wp-includes/functions.php</code> (<code>dead_db()</code>) and
+<code>class-wpdb.php</code> (<code>wp-content/db-error.php</code>
+drop-in). Result: no [HOSTING TEST] marker remains in Chapter 8; the
+Windows permissions marker is lifted.</p>
+<hr />
+</section>
+<section
+id="chapter-9-set-up-the-firewall-login-protection-and-antispam"
+class="level2">
+<h2>Chapter 9 — Set Up the Firewall, Login Protection, and Antispam</h2>
+<ul>
+<li><strong>All-In-One Security (AIOS) – Security and Firewall, official
+plugin page on WordPress.org</strong> — <a
+href="https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/"
+class="uri">https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/</a>
+— Supports §9.2 (candidate plugin): the publisher lists, in the free
+edition, login lockout (limiting failed attempts), a firewall,
+two-factor authentication, disabling the file editor, changing the table
+prefix, and spam protection. Version 5.5.1 at the time of writing
+(Nov. 30, 2026). CAPTCHA types (Cloudflare Turnstile, Google reCAPTCHA
+V2, Simple math CAPTCHA), XML-RPC blocking, and the free edition’s menus
+were settled from the AIOS 5.5.1 source and the lab (November 30,
+2026).</li>
+<li><strong>Two Factor, official plugin page on WordPress.org</strong> —
+<a href="https://wordpress.org/plugins/two-factor/"
+class="uri">https://wordpress.org/plugins/two-factor/</a> — Supports the
+reminder that two-factor authentication stays the Chapter 5 setup
+(authenticator app/TOTP, email codes, backup codes).</li>
+<li><strong>Forminator Forms, official plugin page on
+WordPress.org</strong> — <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> — Supports
+§9.6: the publisher lists honeypot fields, Google reCAPTCHA, hCaptcha,
+and Cloudflare Turnstile among its antispam tools, and Akismet as a
+third-party integration (version 1.58.6 listed). Options in Forminator
+1.58.6 settled from its source and the form editor on the lab:
+<strong>Behavior</strong> › <strong>Security</strong> › <strong>Enable
+Honeypot protection</strong>, <strong>Enable Akismet spam
+protection</strong>; CAPTCHA field (reCAPTCHA, hCaptcha,
+Turnstile).</li>
+</ul>
+<p>Hosting and Windows pass (sources read November 30, 2026): -
+<strong>WordPress Advanced Administration, “Brute Force
+Attacks”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/security/brute-force/"
+class="uri">https://developer.wordpress.org/advanced-administration/security/brute-force/</a>
+— Supports §9.1: a managed WAF (hosting provider or a service in front
+of it) filters at the edge and rate-limits <code>/wp-login.php</code>
+and <code>/xmlrpc.php</code>; a security plugin is the fallback. -
+<strong>WordPress Advanced Administration, “Nginx”</strong> — <a
+href="https://developer.wordpress.org/advanced-administration/server/web-server/nginx/"
+class="uri">https://developer.wordpress.org/advanced-administration/server/web-server/nginx/</a>
+— Supports §9.1 box: nginx has no per-directory configuration file like
+Apache’s <code>.htaccess</code>. - Source (SRC): WordPress 7.1.5,
+<code>wp-admin/includes/class-wp-debug-data.php</code> (<strong>Site
+Health › Info</strong>, section “Server”, line “Web server”). Result: no
+[HOSTING TEST] marker remains in Chapter 9; plugin behavior stays [LOCAL
+TEST] (L2-12).</p>
+<hr />
+</section>
+<section id="chapter-10-read-the-logs-and-classify-an-alert"
+class="level2">
+<h2>Chapter 10 — Read the Logs and Classify an Alert</h2>
+<ul>
+<li><strong>WordPress documentation — General Settings screen</strong>
+(Timezone setting): <a
+href="https://wordpress.org/documentation/article/settings-general-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-general-screen/</a>
+— supports §10.3 (WordPress shows times in the time zone set in
+<strong>Settings › General</strong>).</li>
+<li><strong>WordPress Developer Resources — Debugging in
+WordPress</strong> (<code>WP_DEBUG</code>, <code>WP_DEBUG_LOG</code>,
+<code>debug.log</code>): <a
+href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/"
+class="uri">https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/</a>
+— supports the PHP error log row in §10.7 (detailed in Chapter 8).</li>
+<li><strong>All-In-One Security (AIOS)</strong>, plugin directory page:
+<a
+href="https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/"
+class="uri">https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/</a>
+— candidate security plugin of Chapter 9, source of the login, lockout,
+firewall, and (if available in the chosen edition) activity logs
+discussed in §10.1, §10.4, §10.7 <strong>[LOCAL TEST]</strong>.</li>
+<li><strong>Forminator</strong>, plugin directory page: <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> — form plugin
+whose submissions screen is used as a source in §10.1 and §10.7.</li>
+<li><strong>RFC 9110, HTTP Semantics</strong> (IETF): <a
+href="https://www.rfc-editor.org/rfc/rfc9110"
+class="uri">https://www.rfc-editor.org/rfc/rfc9110</a> — meaning of
+status codes 200, 302, 403, and 404 (§10.3, §10.4).</li>
+<li><strong>RFC 3339, Date and Time on the Internet: Timestamps</strong>
+(IETF profile of ISO 8601): <a
+href="https://www.rfc-editor.org/rfc/rfc3339"
+class="uri">https://www.rfc-editor.org/rfc/rfc3339</a> — timestamp
+format and UTC offsets used in the log extracts.</li>
+<li><strong>RFC 5737, IPv4 Address Blocks Reserved for
+Documentation</strong>: <a href="https://www.rfc-editor.org/rfc/rfc5737"
+class="uri">https://www.rfc-editor.org/rfc/rfc5737</a> — the
+192.0.2.0/24, 198.51.100.0/24, and 203.0.113.0/24 ranges used in every
+extract.</li>
+<li><strong>Regulation (EU) 2016/679 (GDPR)</strong>, official English
+text: <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+class="uri">https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng</a> —
+Article 4(1) (personal data, “online identifier”), Recital 30 (“internet
+protocol addresses”), Article 5(1)(c) and (e) (data minimisation,
+storage limitation); supports §10.6. Wording checked November 30, 2026
+against the official English text (OJ L 119, 4.5.2016).
+<strong>Jurisdiction:</strong> European Union and EEA.</li>
+</ul>
+<p>Hosting and Windows pass (sources read November 30, 2026): -
+<strong>Apache HTTP Server 2.4, “Log Files”</strong> — <a
+href="https://httpd.apache.org/docs/2.4/logs.html"
+class="uri">https://httpd.apache.org/docs/2.4/logs.html</a> — Supports
+§10.3 and §10.7: Common and Combined Log Format; <code>%t</code> =
+<code>[day/month/year:hour:minute:second zone]</code>, zone written as a
+signed four-digit offset; <code>%&gt;s</code> status; log rotation. -
+<strong>nginx, “Module ngx_http_log_module”</strong> — <a
+href="https://nginx.org/en/docs/http/ngx_http_log_module.html"
+class="uri">https://nginx.org/en/docs/http/ngx_http_log_module.html</a>
+— Supports §10.3 and §10.7: predefined <code>combined</code> format;
+<code>$time_local</code> (Common Log Format) and
+<code>$time_iso8601</code>. Result: no [HOSTING TEST] marker remains in
+Chapter 10; where and how long the host keeps its logs is looked up by
+the reader in the host’s documentation.</p>
+<hr />
+</section>
+<section id="chapter-11-investigate-a-suspicious-site" class="level2">
+<h2>Chapter 11 — Investigate a Suspicious Site</h2>
+<ul>
+<li><strong>WordPress documentation — FAQ: My site was hacked</strong>:
+<a
+href="https://wordpress.org/documentation/article/faq-my-site-was-hacked/"
+class="uri">https://wordpress.org/documentation/article/faq-my-site-was-hacked/</a>
+— general background for responding to a compromised site (§11.1–§11.2);
+the chapter’s “preserve first, act second” method is the book’s
+own.</li>
+<li><strong>WordPress Developer Resources — Hardening
+WordPress</strong>: <a
+href="https://developer.wordpress.org/advanced-administration/security/hardening/"
+class="uri">https://developer.wordpress.org/advanced-administration/security/hardening/</a>
+— background on logs, backups, and access hygiene relied on in
+§11.4–§11.7.</li>
+<li><strong>WordPress documentation — Users screen</strong> (roles,
+removing a role, editing a user): <a
+href="https://wordpress.org/documentation/article/users-screen/"
+class="uri">https://wordpress.org/documentation/article/users-screen/</a>
+— supports blocking <code>web-agency</code> without deleting it (§11.6)
+<strong>[LOCAL TEST]</strong>.</li>
+<li><strong>WordPress documentation — Revisions</strong>: <a
+href="https://wordpress.org/documentation/article/revisions/"
+class="uri">https://wordpress.org/documentation/article/revisions/</a> —
+revisions as a source of evidence (§11.4, §11.8).</li>
+<li><strong>All-In-One Security (AIOS)</strong>, plugin directory page:
+<a
+href="https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/"
+class="uri">https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/</a>
+— candidate security plugin (Chapter 9), source of the login and
+activity logs (§11.4, exercise) <strong>[LOCAL TEST]</strong>.</li>
+<li><strong>Forminator</strong>, plugin directory page: <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> — submissions
+as a source, counted without content (§11.4, H3).</li>
+<li><strong>RFC 9110, HTTP Semantics</strong>: <a
+href="https://www.rfc-editor.org/rfc/rfc9110"
+class="uri">https://www.rfc-editor.org/rfc/rfc9110</a> — reading the 302
+and 200 codes in the exercise access-log extract.</li>
+<li><strong>RFC 5737, IPv4 Address Blocks Reserved for
+Documentation</strong>: <a href="https://www.rfc-editor.org/rfc/rfc5737"
+class="uri">https://www.rfc-editor.org/rfc/rfc5737</a> — addresses used
+in the case file.</li>
+<li><strong>RFC 3339 (ISO 8601 profile)</strong>: <a
+href="https://www.rfc-editor.org/rfc/rfc3339"
+class="uri">https://www.rfc-editor.org/rfc/rfc3339</a> — timestamps and
+UTC periods (<code>2026-12-12T21:00Z</code>) in the request to the host
+(§11.7, exercise).</li>
+</ul>
+<p>Hosting and Windows pass (sources read November 30, 2026): -
+<strong>WordPress.org documentation, “FAQ My site was hacked”</strong>
+(entry above) — read again: “Check with your hosting provider” (shared
+hosting, hack vs. loss of service); ask the host about its backup
+policy; take one more snapshot of the environment, even infected, before
+cleaning (§11.4, §11.6, §11.7). - <strong>Apache HTTP Server 2.4, “Log
+Files”</strong> — <a href="https://httpd.apache.org/docs/2.4/logs.html"
+class="uri">https://httpd.apache.org/docs/2.4/logs.html</a> — Supports
+§11.4: logs are rotated; retention set by the host. - <strong>PHP
+Manual, <code>touch()</code></strong> — <a
+href="https://www.php.net/manual/en/function.touch.php"
+class="uri">https://www.php.net/manual/en/function.touch.php</a> —
+Supports the status note on file dates: a program can set a file’s
+modification time, so server file dates are an indication only. Result:
+no [HOSTING TEST] marker remains in Chapter 11.</p>
+<hr />
+</section>
+<section id="chapter-12-restore-the-site-and-check-its-return-online"
+class="level2">
+<h2>Chapter 12 — Restore the Site and Check Its Return Online</h2>
+<ul>
+<li><strong>Regulation (EU) 2016/679 (GDPR)</strong>, official English
+text on EUR-Lex: <a
+href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+class="uri">https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng</a> —
+Article 33 (notification to the supervisory authority: “without undue
+delay and, where feasible, not later than 72 hours”; reasons for delay;
+documentation, paragraph 5) and Article 34 (communication to data
+subjects in case of high risk; three exceptions in paragraph 3);
+supports §12.6. Wording checked November 30, 2026 against the official
+English text (OJ L 119, 4.5.2016, p. 1; retrieved from the EU
+Publications Office repository that serves EUR-Lex documents, because
+the EUR-Lex page refused automated access).
+<strong>Jurisdiction:</strong> European Union and EEA.</li>
+<li><strong>EDPB Guidelines 9/2022 on personal data breach notification
+under GDPR</strong>: <a
+href="https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-92022-personal-data-breach-notification-under_en"
+class="uri">https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-92022-personal-data-breach-notification-under_en</a>
+— further reading for the person responsible for data protection
+(§12.6). <strong>Jurisdiction:</strong> European Union and EEA.</li>
+<li><strong>CNIL — Notifier une violation de données
+personnelles</strong> (in French): <a
+href="https://www.cnil.fr/fr/notifier-une-violation-de-donnees-personnelles"
+class="uri">https://www.cnil.fr/fr/notifier-une-violation-de-donnees-personnelles</a>
+— example of a national supervisory authority’s guidance (France), cited
+as an example only. <strong>Jurisdiction:</strong> France (EU).</li>
+<li><strong>ICO — UK GDPR data breach reporting (DPA 2018)</strong>: <a
+href="https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/"
+class="uri">https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/</a>
+— “Outside the EU” box: notify “as soon as possible, and where feasible
+within 72 hours”; notify individuals “without undue delay” when the risk
+is high; page marked as under review following the Data (Use and Access)
+Act 2025. Checked November 30, 2026. <strong>Jurisdiction:</strong>
+United Kingdom.</li>
+<li><strong>ICO — 72 hours: how to respond to a personal data
+breach</strong> (small organizations): <a
+href="https://ico.org.uk/for-organisations/advice-for-small-organisations/personal-data-breaches/72-hours-how-to-respond-to-a-personal-data-breach/"
+class="uri">https://ico.org.uk/for-organisations/advice-for-small-organisations/personal-data-breaches/72-hours-how-to-respond-to-a-personal-data-breach/</a>
+— further reading for UK readers. <strong>Jurisdiction:</strong> United
+Kingdom.</li>
+<li><strong>UK GDPR, Articles 33 and 34</strong> (legislation.gov.uk):
+<a href="https://www.legislation.gov.uk/eur/2016/679/article/33"
+class="uri">https://www.legislation.gov.uk/eur/2016/679/article/33</a>
+and <a href="https://www.legislation.gov.uk/eur/2016/679/article/34"
+class="uri">https://www.legislation.gov.uk/eur/2016/679/article/34</a> —
+UK text, for readers in the United Kingdom (not quoted in the chapter).
+<strong>Jurisdiction:</strong> United Kingdom.</li>
+<li><strong>WordPress documentation — Users screen</strong> (deleting a
+user and attributing content): <a
+href="https://wordpress.org/documentation/article/users-screen/"
+class="uri">https://wordpress.org/documentation/article/users-screen/</a>
+— §12.3, stage 2 <strong>[LOCAL TEST]</strong>.</li>
+<li><strong>WordPress Developer Resources — wp-config.php</strong>
+(security keys and salts): <a
+href="https://developer.wordpress.org/apis/wp-config-php/"
+class="uri">https://developer.wordpress.org/apis/wp-config-php/</a> —
+regenerating the keys logs out every session (§12.3, stage 2; detailed
+in Chapter 8, §8.7). No values shown.</li>
+<li><strong>Forminator</strong>, plugin directory page: <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> — submissions,
+export, and email notifications (§12.3, exercise); no import of its own
+entries (Forminator 1.58.6 source).</li>
+<li><strong>Google Search Central — Security issues report</strong>: <a
+href="https://support.google.com/webmasters/answer/9044101"
+class="uri">https://support.google.com/webmasters/answer/9044101</a> —
+example of a review procedure when a search engine has flagged a site
+(§12.5): <strong>Security issues</strong> report, <strong>Request
+Review</strong> once every affected page is fixed; reviews can take
+several days or weeks (read November 30, 2026).</li>
+<li><strong>Local</strong> documentation: <a
+href="https://localwp.com/help-docs/"
+class="uri">https://localwp.com/help-docs/</a> — creating the isolated
+restore site <code>nw-restore-v.local</code> (§12.2) <strong>[LOCAL
+TEST]</strong>.</li>
+</ul>
+<p>Hosting and Windows pass (sources read November 30, 2026): -
+<strong>WordPress Advanced Administration, “Moving WordPress”</strong> —
+<a
+href="https://developer.wordpress.org/advanced-administration/upgrade/migrating/"
+class="uri">https://developer.wordpress.org/advanced-administration/upgrade/migrating/</a>
+— Supports §12.2 and §12.5: back up first; moving files and database;
+new address and <code>wp-config.php</code> details. -
+<strong>WordPress.org documentation, “Settings Reading Screen”</strong>
+— <a
+href="https://wordpress.org/documentation/article/settings-reading-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-reading-screen/</a>
+— Supports §12.2: <strong>Discourage search engines from indexing this
+site</strong> adds <code>noindex, nofollow</code>; it does not block
+access, search engines decide whether to honor it. -
+<strong>WordPress.org documentation, “FAQ My site was hacked”</strong> —
+<a
+href="https://wordpress.org/documentation/article/faq-my-site-was-hacked/"
+class="uri">https://wordpress.org/documentation/article/faq-my-site-was-hacked/</a>
+— Supports §12.3, stage 2: change every access point (FTP/SFTP, admin,
+hosting panel, database, then <code>wp-config.php</code>); new secret
+keys.</p>
+<hr />
+</section>
+<section id="chapter-13-reuse-a-configuration-across-several-sites"
+class="level2">
+<h2>Chapter 13 — Reuse a Configuration Across Several Sites</h2>
+<ul>
+<li><strong>All-In-One Security (AIOS) — plugin page on
+WordPress.org</strong> — <a
+href="https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/"
+class="uri">https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/</a>
+— the candidate security plugin; settings export/import settled from the
+AIOS 5.5.1 source (§13.3: JSON <code>.txt</code> file, full replacement
+on import, no exclusion option).</li>
+<li><strong>WordPress.org Documentation — FAQ Troubleshooting</strong> —
+<a
+href="https://wordpress.org/documentation/article/faq-troubleshooting/"
+class="uri">https://wordpress.org/documentation/article/faq-troubleshooting/</a>
+— deactivating plugins without the admin screens by renaming their
+folders (path B, §13.6 and §13.10; procedure given in Chapter 8,
+§8.3).</li>
+<li><strong>Two Factor — plugin page on WordPress.org</strong> — <a
+href="https://wordpress.org/plugins/two-factor/"
+class="uri">https://wordpress.org/plugins/two-factor/</a> — per-account
+two-factor authentication, never carried over between sites (§13.2,
+§13.9).</li>
+<li><strong>Forminator — plugin page on WordPress.org</strong> — <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> — form
+recipients untouched by the security-plugin import (exercise).</li>
+<li><strong>Local — help documentation</strong> — <a
+href="https://localwp.com/help-docs/"
+class="uri">https://localwp.com/help-docs/</a> — cloning a site to
+create the test copy <code>north-branch-test.local</code> (exact Local
+command: [LOCAL TEST], L2-17).</li>
+<li><strong>Mailpit</strong> — <a href="https://mailpit.axllent.org/"
+class="uri">https://mailpit.axllent.org/</a> — local test mailbox used
+to check that alerts reach the North Branch address.</li>
+<li><strong>GDPR, Regulation (EU) 2016/679, Article 4(1) and Recital
+30</strong> — official English text on EUR-Lex: <a
+href="https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+class="uri">https://eur-lex.europa.eu/eli/reg/2016/679/oj</a> — IP
+addresses as online identifiers, hence personal data (§13.6, exercise).
+<strong>Jurisdiction:</strong> European Union and EEA. Wording checked
+on November 30, 2026 against the official English text (Recital 30:
+“internet protocol addresses”). Outside the EU: UK GDPR, ICO — <a
+href="https://ico.org.uk/" class="uri">https://ico.org.uk/</a> (advice
+to the reader).</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-14-organize-the-checks-and-hand-over-the-site"
+class="level2">
+<h2>Chapter 14 — Organize the Checks and Hand Over the Site</h2>
+<ul>
+<li><strong>WordPress.org Documentation — Roles and
+Capabilities</strong> — <a
+href="https://wordpress.org/documentation/article/roles-and-capabilities/"
+class="uri">https://wordpress.org/documentation/article/roles-and-capabilities/</a>
+— Administrator and Editor roles in the handover (§14.5, steps 1 and
+5).</li>
+<li><strong>Two Factor — plugin page on WordPress.org</strong> — <a
+href="https://wordpress.org/plugins/two-factor/"
+class="uri">https://wordpress.org/plugins/two-factor/</a> — the new
+administrator’s own two-factor setup and backup codes (§14.5, step
+1).</li>
+<li><strong>Forminator — plugin page on WordPress.org</strong> — <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> — sign-up
+entries and notifications checked in the handover (§14.5, step 4).</li>
+<li><strong>ICANN Lookup</strong> — <a href="https://lookup.icann.org/"
+class="uri">https://lookup.icann.org/</a> — public registration-data
+lookup showing a domain’s expiry date without account access (exercise;
+method from Chapter 3).</li>
+<li><strong>Mailpit</strong> — <a href="https://mailpit.axllent.org/"
+class="uri">https://mailpit.axllent.org/</a> — local delivery check of
+the two notifications.</li>
+</ul>
+<p>No regulatory passage in this chapter.</p>
+<p>Hosting and Windows pass (sources read November 30, 2026): access
+outside WordPress follows Chapter 7 and its sources (ICANN, Let’s
+Encrypt, WordPress.org, MDN, Chrome DevTools); no [HOSTING TEST] marker
+remains in Chapter 14.</p>
+<hr />
+</section>
+<section id="appendices-volume-2" class="level2">
+<h2>Appendices — Volume 2</h2>
+<ul>
+<li><strong>All-In-One Security (AIOS)</strong> — <a
+href="https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/"
+class="uri">https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/</a></li>
+<li><strong>Two Factor</strong> — <a
+href="https://wordpress.org/plugins/two-factor/"
+class="uri">https://wordpress.org/plugins/two-factor/</a></li>
+<li><strong>Forminator</strong> — <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a></li>
+<li><strong>Mailpit</strong> — <a href="https://mailpit.axllent.org/"
+class="uri">https://mailpit.axllent.org/</a></li>
+</ul>
+</section>
+</section>
+</main>
+</body>
+</html>
