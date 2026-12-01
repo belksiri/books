@@ -1,0 +1,3 @@
+afb9e97bafb8d102b2425aad520478c1b6f0c24f4459a014b5e7a0040bfccc61  wordpress-step-by-step-demo-site-en.zip
+cd4f21fe885360495378c48341c4065e696ac2f074832dfb1c3aa08233cf3ea6  wordpress-step-by-step-volume-1-kit-en.zip
+ced7d0c3ee7e0c252da9f3738282795f59280f2665b11dff75ee938bab90752e  wordpress-step-by-step-volume-2-kit-en.zip

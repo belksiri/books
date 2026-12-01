@@ -9,6 +9,7 @@ couverture. Chaque livre occupe son propre dossier.
 | *Data science avec Python, pas à pas* | v1.0.1 | [https://belksiri.github.io/books/data-science-python-pas-a-pas/](https://belksiri.github.io/books/data-science-python-pas-a-pas/) |
 | *Vos premiers agents IA, pas à pas* | v1.0.0 | [https://belksiri.github.io/books/vos-premiers-agents-ia-pas-a-pas/](https://belksiri.github.io/books/vos-premiers-agents-ia-pas-a-pas/) |
 | *Maths pour l'IA, pas à pas* | v1.1.0 | [https://belksiri.github.io/books/maths-pour-l-ia-pas-a-pas/](https://belksiri.github.io/books/maths-pour-l-ia-pas-a-pas/) |
+| *WordPress, pas à pas* (*WordPress, Step by Step*), deux tomes | v0.3 (anglais ; allemand et français en préparation) | [https://belksiri.github.io/books/wordpress-pas-a-pas/](https://belksiri.github.io/books/wordpress-pas-a-pas/) |
 
 ## Organisation
 

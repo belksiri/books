@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Sources by chapter — Volume 1</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+<main class="wrap" style="padding-block:32px"><p><a href="../">← WordPress, Step by Step</a></p>
+
+<section
+id="volume-1-install-wordpress-and-build-your-first-site-sources-by-chapter"
+class="level1">
+<h1>Volume 1 — Install WordPress and Build Your First Site — Sources by
+Chapter</h1>
+<p><em>WordPress, Step by Step, 2027 Edition (documents WordPress
+7.1.5). November 30, 2026. Legal sources carry their
+<strong>Jurisdiction</strong>.</em></p>
+<hr />
+<section id="front-matter-and-before-you-start-volume-1" class="level2">
+<h2>Front Matter and Before You Start — Volume 1</h2>
+<ul>
+<li><strong>Local (official site)</strong> — <a
+href="https://localwp.com/" class="uri">https://localwp.com/</a> —
+Supports: the tool used throughout the book, its availability on Mac and
+Windows, and the trademark/publisher note on the copyright page.</li>
+<li><strong>WordPress.org</strong> — <a href="https://wordpress.org/"
+class="uri">https://wordpress.org/</a> — Supports: WordPress as free,
+open-source software; the trademark note.</li>
+<li><strong>WordPress Foundation, trademark policy</strong> — <a
+href="https://wordpressfoundation.org/trademark-policy/"
+class="uri">https://wordpressfoundation.org/trademark-policy/</a> —
+Supports: “WordPress is a trademark of the WordPress Foundation.”</li>
+<li><strong>Creative Commons CC0 1.0</strong> — <a
+href="https://creativecommons.org/publicdomain/zero/1.0/"
+class="uri">https://creativecommons.org/publicdomain/zero/1.0/</a> —
+Supports: the licence of the two photographs in the kit.</li>
+<li><strong>RFC 2606, Reserved Top Level DNS Names</strong> — <a
+href="https://www.rfc-editor.org/rfc/rfc2606"
+class="uri">https://www.rfc-editor.org/rfc/rfc2606</a> — Supports:
+<code>.example</code> is reserved for documentation and leads to no real
+site.</li>
+<li><strong>RFC 6762, Multicast DNS</strong> — <a
+href="https://www.rfc-editor.org/rfc/rfc6762"
+class="uri">https://www.rfc-editor.org/rfc/rfc6762</a> — Supports:
+<code>.local</code> is reserved for local-network names (used here for
+Local sites).</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-1-understanding-wordpress" class="level2">
+<h2>Chapter 1 — Understanding WordPress</h2>
+<ul>
+<li><strong>WordPress.org, About</strong> — <a
+href="https://wordpress.org/about/"
+class="uri">https://wordpress.org/about/</a> — Supports: WordPress is
+free, open-source software developed by a community (§1.3).</li>
+<li><strong>WordPress.org, Requirements</strong> — <a
+href="https://wordpress.org/about/requirements/"
+class="uri">https://wordpress.org/about/requirements/</a> — Supports:
+WordPress runs on PHP with a MySQL or MariaDB database; the host
+provides those versions (§1.3, exercise statement 6).</li>
+<li><strong>WordPress.com vs. WordPress.org (WordPress.com
+support)</strong> — <a href="https://wordpress.com/support/com-vs-org/"
+class="uri">https://wordpress.com/support/com-vs-org/</a> — Supports:
+the difference between the hosted service and self-hosted software
+(§1.4). Plan details deliberately not used.</li>
+<li><strong>WordPress.org documentation, Roles and Capabilities</strong>
+— <a
+href="https://wordpress.org/documentation/article/roles-and-capabilities/"
+class="uri">https://wordpress.org/documentation/article/roles-and-capabilities/</a>
+— Supports: Administrator, Editor, Author, Contributor, Subscriber
+(§1.6).</li>
+<li><strong>WordPress.org documentation, Pages / Posts</strong> — <a
+href="https://wordpress.org/documentation/article/pages/"
+class="uri">https://wordpress.org/documentation/article/pages/</a> and
+<a href="https://wordpress.org/documentation/article/posts/"
+class="uri">https://wordpress.org/documentation/article/posts/</a> —
+Supports: pages as lasting content, posts as dated content (§1.6).</li>
+<li><strong>WordPress.org documentation, WordPress Glossary</strong> —
+<a
+href="https://wordpress.org/documentation/article/wordpress-glossary/"
+class="uri">https://wordpress.org/documentation/article/wordpress-glossary/</a>
+— Supports: vocabulary of §1.6 and Appendix A.</li>
+<li><strong>Twenty Twenty-Five theme (official directory)</strong> — <a
+href="https://wordpress.org/themes/twentytwentyfive/"
+class="uri">https://wordpress.org/themes/twentytwentyfive/</a> —
+Supports: free theme by the WordPress team (§1.6).</li>
+<li><strong>Local (official site)</strong> — <a
+href="https://localwp.com/" class="uri">https://localwp.com/</a> —
+Supports: Local installs a web server, PHP, a database, and WordPress
+(§1.5).</li>
+<li><strong>ICANN, “Registrant Basics” / domain name
+registration</strong> — <a href="https://www.icann.org/registrants"
+class="uri">https://www.icann.org/registrants</a> — Supports: domains
+are registered (rented) for a period through a registrar and must be
+renewed (§1.2, exercise statements 1 and 5).</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-2-install-wordpress-locally" class="level2">
+<h2>Chapter 2 — Install WordPress Locally</h2>
+<ul>
+<li><strong>Local (official site and download)</strong> — <a
+href="https://localwp.com/" class="uri">https://localwp.com/</a> —
+Supports: download page, <strong>Download Local</strong> form, platforms
+(§2.3).</li>
+<li><strong>Local Help Docs, “Installing Local”</strong> — <a
+href="https://localwp.com/help-docs/getting-started/installing-local/"
+class="uri">https://localwp.com/help-docs/getting-started/installing-local/</a>
+— Supports: system requirements, macOS Monterey (12) or higher, Windows
+10 (64-bit) or Windows 11, 4 GB RAM, 1.5 GB disk (§2.2; checked Nov. 30,
+2026).</li>
+<li><strong>Local Help Docs, “Router Mode”</strong> — <a
+href="https://localwp.com/help-docs/advanced/router-mode/"
+class="uri">https://localwp.com/help-docs/advanced/router-mode/</a> —
+Supports: <strong>Preferences › Advanced › Router Mode</strong>, “Site
+Domains” and the “localhost” fallback, no HTTPS in localhost mode (§2.4
+troubleshooting; checked Nov. 30, 2026).</li>
+<li><strong>Local Help Docs, “Installing Local”, Windows
+section</strong> — <a
+href="https://localwp.com/help-docs/getting-started/installing-local/"
+class="uri">https://localwp.com/help-docs/getting-started/installing-local/</a>
+— Supports: “double-click on the application and follow the prompts”;
+Windows Defender pop-ups, “Allow access”, “Allowed Apps” in Windows
+Defender Firewall (§2.3; checked Nov. 30, 2026, hosting and Windows
+pass).</li>
+<li><strong>Microsoft Learn, “SmartScreen reputation for Windows app
+developers”</strong> — <a
+href="https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation"
+class="uri">https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation</a>
+— Supports: warning for unrecognized downloads, “Windows protected your
+PC”, “Run anyway”, publisher name shown for signed apps, enterprise
+policy, Smart App Control (§2.3; checked Nov. 30, 2026).</li>
+<li><strong>Microsoft Learn, “Microsoft Defender SmartScreen”</strong> —
+<a
+href="https://learn.microsoft.com/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/"
+class="uri">https://learn.microsoft.com/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/</a>
+— Supports: SmartScreen checks downloaded files against well-known files
+and warns otherwise (§2.3; checked Nov. 30, 2026).</li>
+<li><strong>Apple Support, “Tell if your Mac has Apple silicon or an
+Intel processor”</strong> — <a
+href="https://support.apple.com/en-us/116943"
+class="uri">https://support.apple.com/en-us/116943</a> — Supports: the
+“Apple Silicon or Intel?” box [VERIFY URL].</li>
+<li><strong>Apple Support, “Open a Mac app from an unknown
+developer”</strong> — <a
+href="https://support.apple.com/guide/mac-help/mh40616/mac"
+class="uri">https://support.apple.com/guide/mac-help/mh40616/mac</a> —
+Supports: <strong>Privacy &amp; Security › Open Anyway</strong> (§2.3)
+[VERIFY URL].</li>
+<li><strong>WordPress.org documentation, Settings General
+Screen</strong> — <a
+href="https://wordpress.org/documentation/article/settings-general-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-general-screen/</a>
+— Supports: <strong>Site Language</strong> (§2.6).</li>
+<li><strong>WordPress.org documentation, Appearance Themes
+Screen</strong> — <a
+href="https://wordpress.org/documentation/article/appearance-themes-screen/"
+class="uri">https://wordpress.org/documentation/article/appearance-themes-screen/</a>
+— Supports: activating and installing a theme (§2.7).</li>
+<li><strong>Twenty Twenty-Five (official theme directory)</strong> — <a
+href="https://wordpress.org/themes/twentytwentyfive/"
+class="uri">https://wordpress.org/themes/twentytwentyfive/</a> —
+Supports: official source and author of the theme (§2.7).</li>
+<li><strong>Later versions / default theme Ipsum</strong> — mentioned
+only as a short note (§2.7); seen on 7.2-RC3 (Playground). The book
+documents WordPress 7.1.5.</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-3-find-your-way-around-the-dashboard"
+class="level2">
+<h2>Chapter 3 — Find Your Way Around the Dashboard</h2>
+<ul>
+<li><strong>WordPress.org documentation, Dashboard Screen</strong> — <a
+href="https://wordpress.org/documentation/article/dashboard-screen/"
+class="uri">https://wordpress.org/documentation/article/dashboard-screen/</a>
+— Supports: Dashboard boxes (§3.3).</li>
+<li><strong>WordPress.org documentation, Toolbar</strong> — <a
+href="https://wordpress.org/documentation/article/toolbar/"
+class="uri">https://wordpress.org/documentation/article/toolbar/</a> —
+Supports: the toolbar linking site and admin (§3.1).</li>
+<li><strong>WordPress.org documentation, Settings General
+Screen</strong> — <a
+href="https://wordpress.org/documentation/article/settings-general-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-general-screen/</a>
+— Supports: identity settings, email change confirmation (§3.4).</li>
+<li><strong>WordPress.org documentation, Settings Reading
+Screen</strong> — <a
+href="https://wordpress.org/documentation/article/settings-reading-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-reading-screen/</a>
+— Supports: homepage display, search engine visibility (§3.5).</li>
+<li><strong>WordPress.org documentation, Settings Discussion
+Screen</strong> — <a
+href="https://wordpress.org/documentation/article/settings-discussion-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-discussion-screen/</a>
+— Supports: manual comment approval (§3.6).</li>
+<li><strong>WordPress.org documentation, Settings Permalinks
+Screen</strong> — <a
+href="https://wordpress.org/documentation/article/settings-permalinks-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-permalinks-screen/</a>
+— Supports: permalink structures (§3.7).</li>
+<li><strong>WordPress.org documentation, Users Your Profile
+Screen</strong> — <a
+href="https://wordpress.org/documentation/article/users-your-profile-screen/"
+class="uri">https://wordpress.org/documentation/article/users-your-profile-screen/</a>
+— Supports: profile fields, display name (§3.11).</li>
+<li><strong>WordPress.org documentation, Page/Post Settings Sidebar and
+previewing</strong> — <a
+href="https://wordpress.org/documentation/article/page-post-settings-sidebar/"
+class="uri">https://wordpress.org/documentation/article/page-post-settings-sidebar/</a>
+— Supports: Status, draft, preview (§3.10).</li>
+<li><strong>Local Help Docs, “Mailpit”</strong> — <a
+href="https://localwp.com/help-docs/local-features/mailpit/"
+class="uri">https://localwp.com/help-docs/local-features/mailpit/</a> —
+Supports: Local catches outgoing email (PHP <code>mail()</code>, hence
+<code>wp_mail()</code>) in Mailpit; menu path “Tools &gt; Mailpit &gt;
+Open Mailpit” (§3.4; checked Nov. 30, 2026).</li>
+<li><strong>Mailpit (project site)</strong> — <a
+href="https://mailpit.axllent.org/"
+class="uri">https://mailpit.axllent.org/</a> — Supports: Mailpit is an
+email testing tool with a web inbox (§3.4).</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-4-create-the-pages" class="level2">
+<h2>Chapter 4 — Create the Pages</h2>
+<ul>
+<li>WordPress Documentation, “Create Pages” — <a
+href="https://wordpress.org/documentation/article/create-pages/"
+class="uri">https://wordpress.org/documentation/article/create-pages/</a>
+— creating and publishing pages in the block editor (§4.1–4.2).</li>
+<li>WordPress Documentation, “Heading block” — <a
+href="https://wordpress.org/documentation/article/heading-block/"
+class="uri">https://wordpress.org/documentation/article/heading-block/</a>
+— heading levels H1–H6 (§4.2).</li>
+<li>WordPress Documentation, “List block” — <a
+href="https://wordpress.org/documentation/article/list-block/"
+class="uri">https://wordpress.org/documentation/article/list-block/</a>
+— list and list items (§4.5).</li>
+<li>WordPress Documentation, “Buttons block” — <a
+href="https://wordpress.org/documentation/article/buttons-block/"
+class="uri">https://wordpress.org/documentation/article/buttons-block/</a>
+— Buttons/Button blocks, styles, links (§4.5–4.6).</li>
+<li>WordPress Documentation, “Page/Post Settings Sidebar” — <a
+href="https://wordpress.org/documentation/article/page-post-settings-sidebar/"
+class="uri">https://wordpress.org/documentation/article/page-post-settings-sidebar/</a>
+— Status, Publish, Slug, Revisions rows (§4.2, §4.11).</li>
+<li>WordPress Documentation, “Image block” — <a
+href="https://wordpress.org/documentation/article/image-block/"
+class="uri">https://wordpress.org/documentation/article/image-block/</a>
+— upload, Media Library, alternative text, resolution (§4.7).</li>
+<li>WordPress Documentation, “Settings Reading Screen” — <a
+href="https://wordpress.org/documentation/article/settings-reading-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-reading-screen/</a>
+— “Your homepage displays,” static page (§4.9).</li>
+<li>W3C WAI, “An alt Decision Tree” — <a
+href="https://www.w3.org/WAI/tutorials/images/decision-tree/"
+class="uri">https://www.w3.org/WAI/tutorials/images/decision-tree/</a> —
+informative vs. decorative images (§4.7, exercise).</li>
+<li>W3C, “Understanding Success Criterion 1.1.1: Non-text Content” (WCAG
+2.2) — <a
+href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html"
+class="uri">https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html</a>
+— text alternatives (§4.7).</li>
+<li>Chrome for Developers, “Simulate mobile devices with device mode” —
+<a href="https://developer.chrome.com/docs/devtools/device-mode"
+class="uri">https://developer.chrome.com/docs/devtools/device-mode</a> —
+390 px check (§4.3). Exact menu labels [VERIFY EN].</li>
+<li>IETF, RFC 2606, “Reserved Top Level DNS Names” — <a
+href="https://www.rfc-editor.org/rfc/rfc2606"
+class="uri">https://www.rfc-editor.org/rfc/rfc2606</a> —
+<code>.example</code> reserved for documentation (§4.4).</li>
+</ul>
+<p>No legal source in this chapter.</p>
+<hr />
+</section>
+<section id="chapter-5-publish-your-first-post" class="level2">
+<h2>Chapter 5 — Publish Your First Post</h2>
+<ul>
+<li>WordPress Documentation, “Posts Categories Screen” — <a
+href="https://wordpress.org/documentation/article/posts-categories-screen/"
+class="uri">https://wordpress.org/documentation/article/posts-categories-screen/</a>
+— adding categories; default category cannot be deleted (§5.2).</li>
+<li>WordPress Documentation, “Posts Tags Screen” — <a
+href="https://wordpress.org/documentation/article/posts-tags-screen/"
+class="uri">https://wordpress.org/documentation/article/posts-tags-screen/</a>
+— tags (§5.5).</li>
+<li>WordPress Documentation, “Page/Post Settings Sidebar” — <a
+href="https://wordpress.org/documentation/article/page-post-settings-sidebar/"
+class="uri">https://wordpress.org/documentation/article/page-post-settings-sidebar/</a>
+— featured image, excerpt, categories, tags, publish date and scheduling
+(§5.4–5.6).</li>
+<li>WordPress Documentation, “Excerpt” — <a
+href="https://wordpress.org/documentation/article/excerpt/"
+class="uri">https://wordpress.org/documentation/article/excerpt/</a> —
+manual vs. automatic excerpts (§5.5, §5.8).</li>
+<li>WordPress Documentation, “Query Loop block” — <a
+href="https://wordpress.org/documentation/article/query-loop-block/"
+class="uri">https://wordpress.org/documentation/article/query-loop-block/</a>
+— query type, filters, post template, pagination, no results
+(§5.7).</li>
+<li>WordPress Documentation, “Post Featured Image block” — <a
+href="https://wordpress.org/documentation/article/post-featured-image-block/"
+class="uri">https://wordpress.org/documentation/article/post-featured-image-block/</a>
+— featured image inside the loop, link and resolution (§5.7).</li>
+<li>WordPress Documentation, “Latest Posts block” — <a
+href="https://wordpress.org/documentation/article/latest-posts-block/"
+class="uri">https://wordpress.org/documentation/article/latest-posts-block/</a>
+— comparison box (§5.7).</li>
+<li>WordPress Documentation, “Media Library Screen” — <a
+href="https://wordpress.org/documentation/article/media-library-screen/"
+class="uri">https://wordpress.org/documentation/article/media-library-screen/</a>
+— grid/list views and row actions (§5.9).</li>
+<li>WordPress Documentation, “Edit Media” — <a
+href="https://wordpress.org/documentation/article/edit-media/"
+class="uri">https://wordpress.org/documentation/article/edit-media/</a>
+— title, alt text, file details, delete permanently (§5.9).</li>
+<li>WordPress Documentation, “Customize date and time format” — <a
+href="https://wordpress.org/documentation/article/customize-date-and-time-format/"
+class="uri">https://wordpress.org/documentation/article/customize-date-and-time-format/</a>
+— <code>F j, Y</code> and <code>g:i a</code> formats used in the English
+edition (§5.6).</li>
+<li>W3C WAI, “An alt Decision Tree” — <a
+href="https://www.w3.org/WAI/tutorials/images/decision-tree/"
+class="uri">https://www.w3.org/WAI/tutorials/images/decision-tree/</a> —
+informative, decorative, and functional images (§5.4, exercise).</li>
+<li>W3C WAI, “Functional Images” — <a
+href="https://www.w3.org/WAI/tutorials/images/functional/"
+class="uri">https://www.w3.org/WAI/tutorials/images/functional/</a> —
+alt text of a linked logo describes the destination (exercise, image
+3).</li>
+<li>W3C, “Understanding Success Criterion 1.1.1: Non-text Content” (WCAG
+2.2) — <a
+href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html"
+class="uri">https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html</a>
+— text alternatives (§5.4).</li>
+</ul>
+<p>No legal source in this chapter.</p>
+<hr />
+</section>
+<section id="chapter-6-build-the-navigation-and-appearance"
+class="level2">
+<h2>Chapter 6 — Build the Navigation and Appearance</h2>
+<ul>
+<li><strong>WordPress documentation — Site Editor</strong>: <a
+href="https://wordpress.org/documentation/article/site-editor/"
+class="uri">https://wordpress.org/documentation/article/site-editor/</a>
+— overview of Appearance › Editor, templates and template parts (§6.1,
+§6.3).</li>
+<li><strong>WordPress documentation — Styles overview</strong>: <a
+href="https://wordpress.org/documentation/article/styles-overview/"
+class="uri">https://wordpress.org/documentation/article/styles-overview/</a>
+— global styles, palette, typography, elements, style revisions (§6.4,
+§6.11).</li>
+<li><strong>WordPress documentation — Navigation block</strong>: <a
+href="https://wordpress.org/documentation/article/navigation-block/"
+class="uri">https://wordpress.org/documentation/article/navigation-block/</a>
+— menus, Page List conversion, overlay menu (§6.5–6.7).</li>
+<li><strong>WordPress documentation — Keyboard shortcuts (block
+editor)</strong>: <a
+href="https://wordpress.org/documentation/article/keyboard-shortcuts-block-editor/"
+class="uri">https://wordpress.org/documentation/article/keyboard-shortcuts-block-editor/</a>
+— Add before/after, delete, group shortcuts (§6.7–6.9) <strong>[VERIFY:
+⌘G for Group listed there]</strong>.</li>
+<li><strong>Twenty Twenty-Five theme</strong>: <a
+href="https://wordpress.org/themes/twentytwentyfive/"
+class="uri">https://wordpress.org/themes/twentytwentyfive/</a> — default
+theme, palette slots, typesets (§6.2, §6.4).</li>
+<li><strong>W3C, WCAG 2.2 — Success Criterion 1.4.3 Contrast
+(Minimum)</strong>: <a
+href="https://www.w3.org/TR/WCAG22/#contrast-minimum"
+class="uri">https://www.w3.org/TR/WCAG22/#contrast-minimum</a> — 4.5:1
+minimum for normal text (§6.10).</li>
+<li><strong>W3C, WCAG 2.2 — Success Criterion 2.4.7 Focus
+Visible</strong>: <a href="https://www.w3.org/TR/WCAG22/#focus-visible"
+class="uri">https://www.w3.org/TR/WCAG22/#focus-visible</a> — visible
+keyboard focus outline (§6.10, step 4).</li>
+<li><strong>W3C, WCAG 2.2 — Success Criterion 2.5.8 Target Size
+(Minimum)</strong>: <a
+href="https://www.w3.org/TR/WCAG22/#target-size-minimum"
+class="uri">https://www.w3.org/TR/WCAG22/#target-size-minimum</a> and
+Understanding document <a
+href="https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+class="uri">https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html</a>
+— 24 × 24 CSS px, spacing rule, exceptions (§6.7 box).</li>
+<li><strong>W3C, WCAG 2.2 — Success Criterion 2.5.5 Target Size
+(Enhanced)</strong>: <a
+href="https://www.w3.org/TR/WCAG22/#target-size-enhanced"
+class="uri">https://www.w3.org/TR/WCAG22/#target-size-enhanced</a> — 44
+× 44 CSS px at level AAA (§6.7 box).</li>
+<li><strong>Apple Human Interface Guidelines — Accessibility</strong>:
+<a
+href="https://developer.apple.com/design/human-interface-guidelines/accessibility"
+class="uri">https://developer.apple.com/design/human-interface-guidelines/accessibility</a>
+— 44 × 44 pt minimum hit target (§6.7 box) <strong>[VERIFY: section
+wording at capture time]</strong>.</li>
+<li><strong>Android Developers — Make apps more accessible</strong>: <a
+href="https://developer.android.com/guide/topics/ui/accessibility/apps"
+class="uri">https://developer.android.com/guide/topics/ui/accessibility/apps</a>
+— 48 × 48 dp touch targets (§6.7 box) <strong>[VERIFY: page URL and
+wording]</strong>.</li>
+</ul>
+<p>No legal source in this chapter (no Jurisdiction line needed).</p>
+<hr />
+</section>
+<section id="chapter-7-add-a-sign-up-form" class="level2">
+<h2>Chapter 7 — Add a Sign-Up Form</h2>
+<ul>
+<li><strong>Forminator on the WordPress.org plugin directory</strong>:
+<a href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> — plugin name,
+author (WPMU DEV), free version, features (§7.1, §7.2) <strong>[VERIFY:
+card name and version at capture time]</strong>.</li>
+<li><strong>Forminator documentation (WPMU DEV)</strong>: <a
+href="https://wpmudev.com/docs/wpmu-dev-plugins/forminator/"
+class="uri">https://wpmudev.com/docs/wpmu-dev-plugins/forminator/</a> —
+form editor, fields, behavior, email notifications, submissions
+(§7.4–7.11) <strong>[VERIFY: section names in the current
+documentation]</strong>.</li>
+<li><strong>WordPress documentation — Managing plugins</strong>: <a
+href="https://wordpress.org/documentation/article/manage-plugins/"
+class="uri">https://wordpress.org/documentation/article/manage-plugins/</a>
+— installing and activating a plugin (§7.2).</li>
+<li><strong>WordPress documentation — Dashboard › Updates
+screen</strong>: <a
+href="https://wordpress.org/documentation/article/dashboard-updates-screen/"
+class="uri">https://wordpress.org/documentation/article/dashboard-updates-screen/</a>
+— updates before building the form (§7.3) <strong>[VERIFY:
+URL]</strong>.</li>
+<li><strong>WordPress documentation — Shortcode block</strong>: <a
+href="https://wordpress.org/documentation/article/shortcode-block/"
+class="uri">https://wordpress.org/documentation/article/shortcode-block/</a>
+— fallback insertion (§7.10).</li>
+<li><strong>Local documentation (Local by WP Engine),
+“Mailpit”</strong>: <a
+href="https://localwp.com/help-docs/local-features/mailpit/"
+class="uri">https://localwp.com/help-docs/local-features/mailpit/</a> —
+“Tools &gt; Mailpit &gt; Open Mailpit” (§7.11, result 3; checked
+Nov. 30, 2026).</li>
+<li><strong>Mailpit project</strong>: <a
+href="https://mailpit.axllent.org/"
+class="uri">https://mailpit.axllent.org/</a> — what the test inbox is
+(§7.11).</li>
+</ul>
+<p>No legal source in this chapter (the consent text is a practical
+message, not a GDPR analysis; Volume 2 covers the regulatory side). No
+Jurisdiction line needed.</p>
+<hr />
+</section>
+<section id="chapter-8-run-the-site-as-a-team" class="level2">
+<h2>Chapter 8 — Run the Site as a Team</h2>
+<ul>
+<li><strong>WordPress Documentation — Roles and Capabilities</strong>:
+<a
+href="https://wordpress.org/documentation/article/roles-and-capabilities/"
+class="uri">https://wordpress.org/documentation/article/roles-and-capabilities/</a>
+— the five roles and what each can do (§8.1, §8.4, exercise).</li>
+<li><strong>WordPress Documentation — Users Screen / Add New User
+Screen</strong>: <a
+href="https://wordpress.org/documentation/article/users-screen/"
+class="uri">https://wordpress.org/documentation/article/users-screen/</a>
+and <a
+href="https://wordpress.org/documentation/article/users-add-new-screen/"
+class="uri">https://wordpress.org/documentation/article/users-add-new-screen/</a>
+— creating an account, fields, password, user notification (§8.2).</li>
+<li><strong>WordPress Developer Reference —
+<code>password_reset_expiration</code> filter</strong>: <a
+href="https://developer.wordpress.org/reference/hooks/password_reset_expiration/"
+class="uri">https://developer.wordpress.org/reference/hooks/password_reset_expiration/</a>
+— default validity of a password-reset link (§8.2, kept as
+[VERIFY]).</li>
+<li><strong>WordPress Documentation — Revisions</strong>: <a
+href="https://wordpress.org/documentation/article/revisions/"
+class="uri">https://wordpress.org/documentation/article/revisions/</a> —
+reading revisions and their authors (§8.5).</li>
+<li><strong>WordPress Documentation — Updating WordPress</strong>: <a
+href="https://wordpress.org/documentation/article/updating-wordpress/"
+class="uri">https://wordpress.org/documentation/article/updating-wordpress/</a>
+— the Updates screen, backing up before updating (§8.7).</li>
+<li><strong>WordPress Documentation — Manage Plugins</strong>: <a
+href="https://wordpress.org/documentation/article/manage-plugins/"
+class="uri">https://wordpress.org/documentation/article/manage-plugins/</a>
+— deactivating and deleting plugins (§8.8).</li>
+<li><strong>WordPress Documentation — Appearance Themes Screen</strong>:
+<a
+href="https://wordpress.org/documentation/article/appearance-themes-screen/"
+class="uri">https://wordpress.org/documentation/article/appearance-themes-screen/</a>
+— deleting unused themes (§8.8).</li>
+<li><strong>WordPress Documentation — Site Health Screen</strong>: <a
+href="https://wordpress.org/documentation/article/site-health-screen/"
+class="uri">https://wordpress.org/documentation/article/site-health-screen/</a>
+— Site Health recommendations (§8.10).</li>
+<li><strong>Local Help Docs, “How to import a WordPress site into
+Local”</strong> (Export section): <a
+href="https://localwp.com/help-docs/getting-started/how-to-import-a-wordpress-site-into-local/"
+class="uri">https://localwp.com/help-docs/getting-started/how-to-import-a-wordpress-site-into-local/</a>
+— “right-click on the site and select “Export.”” (§8.9; checked Nov. 30,
+2026).</li>
+<li><strong>Forminator (WordPress.org plugin directory)</strong>: <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> — the
+Submissions screen reserved for administrators (§8.4).</li>
+</ul>
+<hr />
+</section>
+<section id="chapter-9-put-the-site-online-on-test-hosting"
+class="level2">
+<h2>Chapter 9 — Put the Site Online, on Test Hosting</h2>
+<ul>
+<li><strong>WordPress.org — Before You Install</strong>: <a
+href="https://developer.wordpress.org/advanced-administration/before-install/"
+class="uri">https://developer.wordpress.org/advanced-administration/before-install/</a>
+— requirements include HTTPS support; check that the host fulfills them
+(§9.3).</li>
+<li><strong>Let’s Encrypt — Getting Started</strong>: <a
+href="https://letsencrypt.org/getting-started/"
+class="uri">https://letsencrypt.org/getting-started/</a> — “For many
+people, their hosting provider will get and manage certificates from
+Let’s Encrypt for them”, sometimes behind “a configuration option that
+you will need to enable” (§9.3).</li>
+<li><strong>Google Chrome Help — Check if a site’s connection is secure
+(Computer)</strong>: <a
+href="https://support.google.com/chrome/answer/95617"
+class="uri">https://support.google.com/chrome/answer/95617</a> —
+security icon to the left of the address, “Default (Secure)”, “Not
+secure”; clicking it shows the connection details (§9.3, §9.5).</li>
+<li><strong>WordPress.org — Migrating WordPress</strong>: <a
+href="https://developer.wordpress.org/advanced-administration/upgrade/migrating/"
+class="uri">https://developer.wordpress.org/advanced-administration/upgrade/migrating/</a>
+— references to the old address remain in the database and must be
+replaced, media links included (§9.4, §9.7).</li>
+<li><strong>All-in-One WP Migration (WordPress.org plugin
+directory)</strong>: <a
+href="https://wordpress.org/plugins/all-in-one-wp-migration/"
+class="uri">https://wordpress.org/plugins/all-in-one-wp-migration/</a> —
+plugin used in §9.4 (version 7.114, tested up to 7.2): “Automatic URL
+and path replacement during migration”; export and import menus; “Your
+hosting company decides how large a file you can upload”, limit shown on
+the Import screen.</li>
+<li><strong>ServMask — All-in-One WP Migration User Guide</strong>: <a
+href="https://help.servmask.com/knowledgebase/all-in-one-wp-migration-user-guide/"
+class="uri">https://help.servmask.com/knowledgebase/all-in-one-wp-migration-user-guide/</a>
+— Export › File, Download, <code>.wpress</code> backup; Import › File;
+warning that the backup replaces matching content; “Proceed” (import can
+no longer be halted); log in with the imported site’s username and
+password; save permalinks twice; the free version sets no upload limit
+of its own (§9.4).</li>
+<li><strong>WordPress.org — HTTPS</strong>: <a
+href="https://developer.wordpress.org/advanced-administration/security/https/"
+class="uri">https://developer.wordpress.org/advanced-administration/security/https/</a>
+— WordPress works over HTTPS once the web server has a certificate;
+HTTP→HTTPS redirects are web-server rules (§9.5).</li>
+<li><strong>WordPress.org — Settings General screen</strong>: <a
+href="https://wordpress.org/documentation/article/settings-general-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-general-screen/</a>
+— WordPress Address (URL) and Site Address (URL) (§9.5); email not
+received: check spam, wait a few minutes, verify that the hosting
+provider is configured to send WordPress emails, consider an SMTP plugin
+or transactional email service, contact the host (§9.9).</li>
+<li><strong>WordPress.org — Settings Reading screen</strong>: <a
+href="https://wordpress.org/documentation/article/settings-reading-screen/"
+class="uri">https://wordpress.org/documentation/article/settings-reading-screen/</a>
+— “Discourage search engines from indexing this site”; “it is up to
+search engines to honor your request” (§9.10).</li>
+<li><strong>WordPress.org — Site Health screen</strong>: <a
+href="https://wordpress.org/documentation/article/site-health-screen/"
+class="uri">https://wordpress.org/documentation/article/site-health-screen/</a>
+— Status (critical issues, recommended improvements, passed tests) and
+Info, including “Is this site discouraging search engines?” (§9.10,
+§9.11). Test labels “Your website does not use HTTPS” / “Your website is
+using an active HTTPS connection”: WordPress 7.1.5 source,
+<code>wp-admin/includes/class-wp-site-health.php</code>.</li>
+<li><strong>Forminator (WordPress.org plugin directory)</strong>: <a
+href="https://wordpress.org/plugins/forminator/"
+class="uri">https://wordpress.org/plugins/forminator/</a> —
+notifications, recipients, submissions, resending (§9.9).</li>
+<li><strong>WordPress.org — Users Your Profile Screen</strong>: <a
+href="https://wordpress.org/documentation/article/users-your-profile-screen/"
+class="uri">https://wordpress.org/documentation/article/users-your-profile-screen/</a>
+— setting a new password (§9.8).</li>
+</ul>
+<p>No regulatory passage in this chapter. SMTP plugin: deliberately not
+named; the book sends the reader to the WordPress.org plugin directory,
+the plugin’s own documentation, and the host’s SMTP settings (§9.9).
+Password protection of the test address: phrased as a question to the
+host (no generic official source; the option and its name depend on the
+host).</p>
+<hr />
+</section>
+<section
+id="chapter-10-finish-volume-1-acceptance-tests-the-hand-off-archive-the-verified-copy"
+class="level2">
+<h2>Chapter 10 — Finish Volume 1: Acceptance Tests, the Hand-Off
+Archive, the Verified Copy</h2>
+<ul>
+<li><strong>Local Help Docs, “How to import a WordPress site into
+Local”</strong>: <a
+href="https://localwp.com/help-docs/getting-started/how-to-import-a-wordpress-site-into-local/"
+class="uri">https://localwp.com/help-docs/getting-started/how-to-import-a-wordpress-site-into-local/</a>
+— exporting a site (right-click › “Export”), importing a
+<code>.zip</code> (containing <code>wp-content</code> and an
+<code>.sql</code> dump) by dragging it over Local or with “Import” in
+Local’s menu (§10.4, §10.5; checked Nov. 30, 2026).</li>
+<li><strong>Apple — <code>shasum</code> manual page</strong> (macOS
+Terminal, <code>man shasum</code>) — computing a SHA-256 fingerprint on
+Mac (§10.4). No stable official web URL cited.</li>
+<li><strong>Microsoft Learn — Get-FileHash</strong>: <a
+href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash"
+class="uri">https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash</a>
+— computing a SHA-256 fingerprint on Windows: SHA256 is the default
+algorithm; output Algorithm, Hash, Path; also documented for Windows
+PowerShell 5.1 (§10.4; checked Nov. 30, 2026).</li>
+<li><strong>Microsoft Learn — attrib</strong>: <a
+href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/attrib"
+class="uri">https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/attrib</a>
+— <code>attrib +r</code> sets the Read-only file attribute;
+<code>attrib</code> alone displays attributes (§10.7; checked Nov. 30,
+2026).</li>
+<li><strong>WordPress Documentation — Updating WordPress</strong>: <a
+href="https://wordpress.org/documentation/article/updating-wordpress/"
+class="uri">https://wordpress.org/documentation/article/updating-wordpress/</a>
+— reading the current version on the Updates screen (§10.4).</li>
+</ul>
+<p>Internal references (project files, not external sources): Volume 1
+acceptance sheet (kit <code>acceptance/</code>), reference-state
+specification Volume 1 → Volume 2, Volume 2 Workshop 0 (§0.1).</p>
+<hr />
+</section>
+<section id="appendices-volume-1" class="level2">
+<h2>Appendices — Volume 1</h2>
+<ul>
+<li><strong>GDPR — Regulation (EU) 2016/679, official English text on
+EUR-Lex</strong>: <a
+href="https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+class="uri">https://eur-lex.europa.eu/eli/reg/2016/679/oj</a> — glossary
+entry “GDPR” (Appendix A). <strong>Jurisdiction:</strong> European Union
+and EEA. No article is quoted or paraphrased.</li>
+</ul>
+</section>
+</section>
+</main>
+</body>
+</html>
