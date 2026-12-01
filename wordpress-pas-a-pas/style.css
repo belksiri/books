@@ -106,6 +106,7 @@ footer a{overflow-wrap:anywhere}
 @media (max-width:720px){.btns .btn3{flex:1 1 0}.chap{padding:16px}}
 @media (prefers-reduced-motion:no-preference){.btn3{transition:background .15s,border-color .15s,color .15s}}
 
+.bio ul{margin:.6em 0;padding-left:1.2em}.bio li{margin:.35em 0}.bio p{margin:0 0 .5em}.bio .note{font-size:14px;color:#b9c3dc;margin-top:.7em}
 /* WordPress, pas à pas : vignette typographique (pas de couverture publiée) et cartes de tomes */
 .hero .tuile{aspect-ratio:2/3;border-radius:4px;box-shadow:0 24px 48px -18px rgba(0,0,0,.65);background:#23262a;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:10% 9%;border-bottom:14px solid #fa7b1b}
 .hero .tuile b{font-family:"Source Sans 3",sans-serif;font-weight:700;font-size:clamp(26px,4vw,38px);line-height:1.06;display:block}
@@ -124,3 +125,4 @@ footer a{overflow-wrap:anywhere}
 .tag.attente{display:inline-block;margin:0}
 .vol .btn-note{color:var(--mute);font-size:14px;margin:8px 0 12px}
 @media (max-width:720px){.hero .tuile{max-width:200px}}
+.hero .covers{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media (min-width:721px){.hero.two{grid-template-columns:minmax(0,400px) 1fr}}@media (max-width:720px){.hero .covers{max-width:330px;margin:0 auto}}
