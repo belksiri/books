@@ -1,3 +1,6 @@
 afb9e97bafb8d102b2425aad520478c1b6f0c24f4459a014b5e7a0040bfccc61  wordpress-step-by-step-demo-site-en.zip
 cd4f21fe885360495378c48341c4065e696ac2f074832dfb1c3aa08233cf3ea6  wordpress-step-by-step-volume-1-kit-en.zip
 ced7d0c3ee7e0c252da9f3738282795f59280f2665b11dff75ee938bab90752e  wordpress-step-by-step-volume-2-kit-en.zip
+86d515c5eeb3870b458e289a1a34d38ccaf5a7d3f04d742a3bf0fa69d93368bd  wordpress-pas-a-pas-site-demo-fr.zip
+b1795ebb1112ad9f3c7f4c0e213a0a8619a51a92576a555412c267cf6e03bc88  wordpress-pas-a-pas-tome-1-kit-fr.zip
+d9971d9786d3bbc6ea927979327806f7f4ed559e434d62a1355c3754b6f0d12a  wordpress-pas-a-pas-tome-2-kit-fr.zip
