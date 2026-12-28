@@ -1,0 +1,35 @@
+{
+  "collection": "Paso a paso — Programa",
+  "etapes": [
+    {
+      "scene": "Cabecera",
+      "duree_s": 20,
+      "transition": "Desvanecimiento"
+    },
+    {
+      "scene": "Presentación",
+      "duree_s": 120,
+      "transition": "Stinger"
+    },
+    {
+      "scene": "Demostración",
+      "duree_s": 150,
+      "transition": "Desvanecimiento"
+    },
+    {
+      "scene": "Invitado",
+      "duree_s": 120,
+      "transition": "Desvanecimiento"
+    },
+    {
+      "scene": "Conclusión",
+      "duree_s": 70,
+      "transition": "Desvanecimiento"
+    },
+    {
+      "scene": "Fin del programa",
+      "duree_s": 20,
+      "transition": "Stinger"
+    }
+  ]
+}

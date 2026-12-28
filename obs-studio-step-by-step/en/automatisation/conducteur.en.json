@@ -1,0 +1,16 @@
+{
+  "collection": "Step by Step — Automate",
+  "accueil": "Welcome",
+  "texte_compte": "Countdown",
+  "compte": 3,
+  "plan": [
+    {
+      "scene": "Demo",
+      "duree_s": 20
+    },
+    {
+      "scene": "End",
+      "duree_s": 5
+    }
+  ]
+}

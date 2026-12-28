@@ -1,0 +1,11 @@
+# Produits par le lecteur · created by the reader · vom Leser erzeugt
+a-importer/
+*/a-importer/
+# Médias : pièce jointe de version · media: release asset · Medien: Anhang der Version
+*/medias/
+# Caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store

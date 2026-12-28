@@ -1,0 +1,48 @@
+# Serveur de diffusion local du livre « OBS Studio — Pas à pas » (chapitre 12).
+# MediaMTX (licence MIT), essayé avec la version 1.23.0. Licence de ce fichier : MIT.
+#
+# Ce que fait ce fichier :
+#  - un seul protocole, RTMP, écouté sur 127.0.0.1 : seul votre ordinateur peut s'y connecter ;
+#  - tous les autres serveurs de MediaMTX sont coupés (RTSP, HLS, WebRTC, SRT, MoQ, interface web, API…) ;
+#  - un seul chemin accepté : livre/livre-obs-test. Une autre « clé de stream » est refusée.
+# La clé « livre-obs-test » est fictive : elle ne protège rien, elle sert d'exemple. N'utilisez jamais ici
+# une vraie clé de plateforme.
+#
+# Lancer :  ./mediamtx mediamtx-livre.yml      (arrêter : Ctrl+C dans la même fenêtre)
+# OBS     : Service « Personnalisé... », Serveur rtmp://127.0.0.1:1935/livre, Clé de stream livre-obs-test
+# Lire    : ffplay rtmp://127.0.0.1:1935/livre/livre-obs-test
+
+logLevel: info
+logDestinations: [stdout]
+
+# Accès : n'importe quel programme de cet ordinateur (127.0.0.1) peut publier et lire. Rien d'autre.
+authMethod: internal
+authInternalUsers:
+  - user: any
+    pass:
+    ips: [127.0.0.1/32, "::1/128"]
+    permissions:
+      - action: publish
+      - action: read
+
+# Le seul serveur actif : RTMP, sans chiffrement, sur l'adresse locale uniquement.
+rtmp: true
+rtmpEncryption: "no"
+rtmpAddress: 127.0.0.1:1935
+
+# Tout le reste est coupé.
+api: false
+metrics: false
+pprof: false
+playback: false
+ui: false
+rtsp: false
+hls: false
+webrtc: false
+srt: false
+moq: false
+
+# Un seul chemin : « livre/livre-obs-test ». Les autres sont refusés.
+paths:
+  livre/livre-obs-test:
+    source: publisher

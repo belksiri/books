@@ -1,0 +1,37 @@
+/* Édition Belksiri — compagnon « OBS Studio — Pas à pas ». Aucune ressource externe. */
+:root{--nuit:#0C1228;--violet:#261448;--turquoise:#71F3D3;--orange:#ED8232;--dore:#DEAC4A;
+--texte:#E9ECF5;--doux:#A9B0C8;--bord:rgba(113,243,211,.22)}
+*{box-sizing:border-box}
+html{background:var(--nuit);color:var(--texte);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"DejaVu Sans",sans-serif}
+body{margin:0;background:linear-gradient(160deg,var(--violet) 0,var(--nuit) 420px) no-repeat}
+a{color:var(--turquoise)}a:hover{color:var(--dore)}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.saut{position:absolute;left:-999px}.saut:focus{left:12px;top:12px;background:var(--orange);color:var(--nuit);padding:6px 10px}
+.enveloppe{max-width:1040px;margin:0 auto;padding:0 20px}
+header.haut{border-bottom:1px solid var(--bord)}
+header.haut .enveloppe{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.marque{display:flex;align-items:center;gap:10px;color:var(--texte);text-decoration:none;font-weight:600;letter-spacing:.04em}
+.marque img{width:34px;height:34px}
+nav.langues{display:flex;flex-wrap:wrap;gap:6px}
+nav.langues a,nav.langues span{padding:4px 10px;border:1px solid var(--bord);border-radius:999px;font-size:.9rem;text-decoration:none}
+nav.langues a[aria-current]{background:var(--turquoise);color:var(--nuit);font-weight:700}
+nav.langues span{color:var(--doux);border-style:dashed}
+.heros{padding:48px 0 28px}
+.surtitre{color:var(--dore);text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin:0 0 8px}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.1;margin:0 0 10px}
+.auteur{font-weight:700;letter-spacing:.08em;margin:6px 0}
+.version{display:inline-block;margin-top:10px;padding:6px 14px;border-radius:6px;background:var(--orange);color:var(--nuit);font-weight:700}
+h2{color:var(--dore);font-size:1.35rem;margin:36px 0 12px}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.carte{display:block;padding:14px 16px;border:1px solid var(--bord);border-radius:10px;background:rgba(38,20,72,.55);text-decoration:none;color:var(--texte)}
+a.carte:hover{border-color:var(--turquoise)}
+.carte .titre{display:block;font-weight:700;color:var(--turquoise)}
+.carte .detail{display:block;color:var(--doux);font-size:.92rem;margin-top:4px}
+.carte .liens{display:block;margin-top:6px;font-size:.88rem;overflow-wrap:anywhere}
+.carte.inactive{border-style:dashed;opacity:.8}
+ol.projets{padding-left:1.4em}ol.projets li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--bord)}td.n{text-align:right;white-space:nowrap}
+code{font-family:ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:.88em;color:var(--dore)}
+.note{border-left:4px solid var(--orange);padding:8px 14px;background:rgba(237,130,50,.08)}
+footer{margin:48px 0 0;padding:20px 0 36px;border-top:1px solid var(--bord);color:var(--doux);font-size:.88rem}

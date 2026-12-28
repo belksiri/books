@@ -10,6 +10,7 @@ couverture. Chaque livre occupe son propre dossier.
 | *Vos premiers agents IA, pas à pas* | v1.0.0 | [https://belksiri.github.io/books/vos-premiers-agents-ia-pas-a-pas/](https://belksiri.github.io/books/vos-premiers-agents-ia-pas-a-pas/) |
 | *Maths pour l'IA, pas à pas* | v1.1.0 | [https://belksiri.github.io/books/maths-pour-l-ia-pas-a-pas/](https://belksiri.github.io/books/maths-pour-l-ia-pas-a-pas/) |
 | *WordPress, pas à pas* (*WordPress, Step by Step*), deux tomes | v0.3 (anglais ; allemand et français en préparation) | [https://belksiri.github.io/books/wordpress-pas-a-pas/](https://belksiri.github.io/books/wordpress-pas-a-pas/) |
+| *OBS Studio — Pas à pas* (*Step by Step*, *Schritt für Schritt*) | v2027.1 (français, anglais, allemand) | [https://belksiri.github.io/books/obs-studio-step-by-step/](https://belksiri.github.io/books/obs-studio-step-by-step/) |
 
 ## Organisation
 
@@ -46,6 +47,8 @@ fr, en, es, de : 18 notebooks par langue pour les chapitres 1 à 9),
 que le livre renvoie à ouvrir dans Colab. Ce dossier est produit par
 `compagnon/construire_compagnon.py` dans le projet éditorial et copié tel quel ;
 le manuscrit et les fichiers de fabrication restent dans ce projet.
+
+Exception également pour *OBS Studio — Pas à pas* : le dossier `obs-studio-step-by-step/<langue>/corriges/` contient les corrigés des exercices, comme l'annonce le livre.
 
 ## Signaler un problème
 

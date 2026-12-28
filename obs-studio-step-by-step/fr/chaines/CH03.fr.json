@@ -1,0 +1,10 @@
+{
+  "_statut": "texte de référence",
+  "collection": "Pas à pas — Premier enregistrement",
+  "source_voix": "Voix (démo)",
+  "dossier_enregistrements": "Enregistrements",
+  "obs:Basic.Scene": "Scène",
+  "obs:mac-capture:SCK.Name": "Capture d'écran macOS",
+  "obs:obs-transitions:CutTransition": "Coupure",
+  "obs:obs-transitions:FadeTransition": "Fondu"
+}

@@ -1,0 +1,35 @@
+{
+  "collection": "Schritt für Schritt — Sendung",
+  "etapes": [
+    {
+      "scene": "Vorspann",
+      "duree_s": 20,
+      "transition": "Überblende"
+    },
+    {
+      "scene": "Vorstellung",
+      "duree_s": 120,
+      "transition": "Stinger"
+    },
+    {
+      "scene": "Vorführung",
+      "duree_s": 150,
+      "transition": "Überblende"
+    },
+    {
+      "scene": "Gast",
+      "duree_s": 120,
+      "transition": "Überblende"
+    },
+    {
+      "scene": "Abschluss",
+      "duree_s": 70,
+      "transition": "Überblende"
+    },
+    {
+      "scene": "Ende der Sendung",
+      "duree_s": 20,
+      "transition": "Stinger"
+    }
+  ]
+}

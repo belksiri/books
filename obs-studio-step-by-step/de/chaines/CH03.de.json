@@ -1,0 +1,10 @@
+{
+  "_statut": "traduction, à relire par un locuteur natif",
+  "collection": "Schritt für Schritt — Erste Aufnahme",
+  "source_voix": "Stimme (Demo)",
+  "dossier_enregistrements": "Aufnahmen",
+  "obs:Basic.Scene": "Szene",
+  "obs:mac-capture:SCK.Name": "macOS-Bildschirmaufnahme",
+  "obs:obs-transitions:CutTransition": "Schnitt",
+  "obs:obs-transitions:FadeTransition": "Überblende"
+}

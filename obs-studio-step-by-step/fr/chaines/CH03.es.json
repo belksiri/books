@@ -1,0 +1,10 @@
+{
+  "_statut": "traduction, à relire par un locuteur natif",
+  "collection": "Paso a paso — Primera grabación",
+  "source_voix": "Voz (demo)",
+  "dossier_enregistrements": "Grabaciones",
+  "obs:Basic.Scene": "Escena",
+  "obs:mac-capture:SCK.Name": "Captura de Pantalla de macOS",
+  "obs:obs-transitions:CutTransition": "Corte",
+  "obs:obs-transitions:FadeTransition": "Desvanecimiento"
+}

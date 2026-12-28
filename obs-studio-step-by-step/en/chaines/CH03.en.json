@@ -1,0 +1,10 @@
+{
+  "_statut": "traduction, à relire par un locuteur natif",
+  "collection": "Step by Step — First recording",
+  "source_voix": "Voice (demo)",
+  "dossier_enregistrements": "Recordings",
+  "obs:Basic.Scene": "Scene",
+  "obs:mac-capture:SCK.Name": "macOS Screen Capture",
+  "obs:obs-transitions:CutTransition": "Cut",
+  "obs:obs-transitions:FadeTransition": "Fade"
+}

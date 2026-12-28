@@ -1,0 +1,11 @@
+{
+  "_statut": "traduction, à relire par un locuteur natif",
+  "collection": "Schritt für Schritt — Videoeinstellungen",
+  "scene_demo": "Demo",
+  "source_video": "Demovideo",
+  "source_voix": "Stimme",
+  "source_musique": "Musik",
+  "dossier_enregistrements": "Aufnahmen",
+  "obs:obs-transitions:CutTransition": "Schnitt",
+  "obs:obs-transitions:FadeTransition": "Überblende"
+}

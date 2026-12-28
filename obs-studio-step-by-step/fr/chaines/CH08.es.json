@@ -1,0 +1,11 @@
+{
+  "_statut": "traduction, à relire par un locuteur natif",
+  "collection": "Paso a paso — Ajustes de vídeo",
+  "scene_demo": "Demo",
+  "source_video": "Vídeo demo",
+  "source_voix": "Voz",
+  "source_musique": "Música",
+  "dossier_enregistrements": "Grabaciones",
+  "obs:obs-transitions:CutTransition": "Corte",
+  "obs:obs-transitions:FadeTransition": "Desvanecimiento"
+}

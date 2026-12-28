@@ -1,0 +1,11 @@
+{
+  "_statut": "référence",
+  "collection": "Pas à pas — Réglages vidéo",
+  "scene_demo": "Démo",
+  "source_video": "Vidéo démo",
+  "source_voix": "Voix",
+  "source_musique": "Musique",
+  "dossier_enregistrements": "Enregistrements",
+  "obs:obs-transitions:CutTransition": "Coupure",
+  "obs:obs-transitions:FadeTransition": "Fondu"
+}

@@ -1,0 +1,35 @@
+{
+  "collection": "Stap voor stap — Uitzending",
+  "etapes": [
+    {
+      "scene": "Leader",
+      "duree_s": 20,
+      "transition": "Vervagen"
+    },
+    {
+      "scene": "Presentatie",
+      "duree_s": 120,
+      "transition": "Stinger"
+    },
+    {
+      "scene": "Demonstratie",
+      "duree_s": 150,
+      "transition": "Vervagen"
+    },
+    {
+      "scene": "Gast",
+      "duree_s": 120,
+      "transition": "Vervagen"
+    },
+    {
+      "scene": "Afsluiting",
+      "duree_s": 70,
+      "transition": "Vervagen"
+    },
+    {
+      "scene": "Einde van de uitzending",
+      "duree_s": 20,
+      "transition": "Stinger"
+    }
+  ]
+}
