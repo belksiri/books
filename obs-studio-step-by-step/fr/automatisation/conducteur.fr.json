@@ -1,0 +1,16 @@
+{
+  "collection": "Pas à pas — Automatiser",
+  "accueil": "Accueil",
+  "texte_compte": "Compte à rebours",
+  "compte": 3,
+  "plan": [
+    {
+      "scene": "Démonstration",
+      "duree_s": 20
+    },
+    {
+      "scene": "Fin",
+      "duree_s": 5
+    }
+  ]
+}

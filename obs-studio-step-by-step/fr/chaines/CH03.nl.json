@@ -1,0 +1,10 @@
+{
+  "_statut": "traduction, à relire par un locuteur natif",
+  "collection": "Stap voor stap — Eerste opname",
+  "source_voix": "Stem (demo)",
+  "dossier_enregistrements": "Opnames",
+  "obs:Basic.Scene": "Scène",
+  "obs:mac-capture:SCK.Name": "macOS schermopname",
+  "obs:obs-transitions:CutTransition": "Knippen",
+  "obs:obs-transitions:FadeTransition": "Vervagen"
+}

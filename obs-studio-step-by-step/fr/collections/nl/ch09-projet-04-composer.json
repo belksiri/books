@@ -1,0 +1,1316 @@
+{
+ "name": "Stap voor stap — Componeren",
+ "sources": [
+  {
+   "prev_ver": 553648131,
+   "name": "Lestitel",
+   "uuid": "e037ebd6-a54a-48b0-b920-cb4cf1eda20e",
+   "id": "text_ft2_source",
+   "versioned_id": "text_ft2_source_v2",
+   "settings": {
+    "text": "Een histogram lezen",
+    "font": {
+     "face": "DejaVu Sans",
+     "flags": 1,
+     "size": 84,
+     "style": "Bold"
+    },
+    "drop_shadow": false,
+    "color1": 4287385119,
+    "color2": 4287385119
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Achtergrond naamtitel",
+   "uuid": "13e8fc75-0e50-4a6e-a7c4-6704ce935910",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "@@MEDIAS@@/CH09/bandeau-nom.png"
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Naam",
+   "uuid": "a5e55dd5-9cff-4470-8ceb-bf0fa12c2583",
+   "id": "text_ft2_source",
+   "versioned_id": "text_ft2_source_v2",
+   "settings": {
+    "text": "Léa",
+    "font": {
+     "face": "DejaVu Sans",
+     "flags": 1,
+     "size": 46,
+     "style": "Bold"
+    },
+    "drop_shadow": false,
+    "color1": 4294967295,
+    "color2": 4294967295
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Functie",
+   "uuid": "198e2dc6-9a5d-43a7-ac41-db98c2b9e0d0",
+   "id": "text_ft2_source",
+   "versioned_id": "text_ft2_source_v2",
+   "settings": {
+    "text": "Trainer",
+    "font": {
+     "face": "DejaVu Sans",
+     "flags": 0,
+     "size": 30,
+     "style": "Book"
+    },
+    "drop_shadow": false,
+    "color1": 4294967295,
+    "color2": 4294967295
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Lesachtergrond",
+   "uuid": "dbe7431f-8370-49c5-92c3-ee0daaa34019",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "@@MEDIAS@@/CH09/fond-cours.png"
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Webcam",
+   "uuid": "e4076f09-f6c3-47cb-b639-b58ee5662c93",
+   "id": "ffmpeg_source",
+   "versioned_id": "ffmpeg_source",
+   "settings": {
+    "local_file": "@@MEDIAS@@/CH09/intervenant-terne-30s.mp4",
+    "looping": true
+   },
+   "mixers": 255,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": true,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {
+    "libobs.mute": [],
+    "libobs.unmute": [],
+    "libobs.monitor-on": [],
+    "libobs.monitor-off": [],
+    "libobs.push-to-mute": [],
+    "libobs.push-to-talk": [],
+    "MediaSource.Restart": [],
+    "MediaSource.Play": [],
+    "MediaSource.Pause": [],
+    "MediaSource.Stop": []
+   },
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {},
+   "filters": [
+    {
+     "prev_ver": 553648131,
+     "name": "Correction des couleurs",
+     "uuid": "12cdc286-dc80-4e32-9f86-8d08d249becb",
+     "id": "color_filter",
+     "versioned_id": "color_filter_v2",
+     "settings": {
+      "contrast": 0.6,
+      "brightness": 0.02,
+      "saturation": 0.5,
+      "color_multiply": 16774399
+     },
+     "mixers": 0,
+     "sync": 0,
+     "flags": 0,
+     "volume": 1.0,
+     "balance": 0.5,
+     "enabled": true,
+     "muted": false,
+     "push-to-mute": false,
+     "push-to-mute-delay": 0,
+     "push-to-talk": false,
+     "push-to-talk-delay": 0,
+     "hotkeys": {},
+     "deinterlace_mode": 0,
+     "deinterlace_field_order": 0,
+     "monitoring_type": 0,
+     "monitoring_enabled": false,
+     "private_settings": {}
+    },
+    {
+     "prev_ver": 553648131,
+     "name": "Appliquer un LUT",
+     "uuid": "7f2f19de-6421-4526-aaa6-5e8f9a5fb97c",
+     "id": "clut_filter",
+     "versioned_id": "clut_filter",
+     "settings": {
+      "image_path": "@@MEDIAS@@/CH09/lut-chaude.cube",
+      "clut_amount": 0.5
+     },
+     "mixers": 0,
+     "sync": 0,
+     "flags": 0,
+     "volume": 1.0,
+     "balance": 0.5,
+     "enabled": true,
+     "muted": false,
+     "push-to-mute": false,
+     "push-to-mute-delay": 0,
+     "push-to-talk": false,
+     "push-to-talk-delay": 0,
+     "hotkeys": {},
+     "deinterlace_mode": 0,
+     "deinterlace_field_order": 0,
+     "monitoring_type": 0,
+     "monitoring_enabled": false,
+     "private_settings": {}
+    },
+    {
+     "prev_ver": 553648131,
+     "name": "Masque d'image/mélange",
+     "uuid": "d814c38a-ac9d-4497-8707-af433d7b6e27",
+     "id": "mask_filter",
+     "versioned_id": "mask_filter_v2",
+     "settings": {
+      "image_path": "@@MEDIAS@@/CH09/masque-rond.png",
+      "type": "mask_alpha_filter.effect"
+     },
+     "mixers": 0,
+     "sync": 0,
+     "flags": 0,
+     "volume": 1.0,
+     "balance": 0.5,
+     "enabled": true,
+     "muted": false,
+     "push-to-mute": false,
+     "push-to-mute-delay": 0,
+     "push-to-talk": false,
+     "push-to-talk-delay": 0,
+     "hotkeys": {},
+     "deinterlace_mode": 0,
+     "deinterlace_field_order": 0,
+     "monitoring_type": 0,
+     "monitoring_enabled": false,
+     "private_settings": {}
+    }
+   ]
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Ronde rand",
+   "uuid": "4a0b3c29-6f60-476f-856b-861272407bdd",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "@@MEDIAS@@/CH09/cadre-rond.png"
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Presentator (green screen)",
+   "uuid": "a89c3925-a66b-44e1-84e9-2f57bb6f1d01",
+   "id": "ffmpeg_source",
+   "versioned_id": "ffmpeg_source",
+   "settings": {
+    "local_file": "@@MEDIAS@@/CH09/intervenant-fond-vert-30s.mp4",
+    "looping": true
+   },
+   "mixers": 255,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": true,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {
+    "libobs.mute": [],
+    "libobs.unmute": [],
+    "libobs.monitor-on": [],
+    "libobs.monitor-off": [],
+    "libobs.push-to-mute": [],
+    "libobs.push-to-talk": [],
+    "MediaSource.Restart": [],
+    "MediaSource.Play": [],
+    "MediaSource.Pause": [],
+    "MediaSource.Stop": []
+   },
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {},
+   "filters": [
+    {
+     "prev_ver": 553648131,
+     "name": "Incrustation par chrominance (Chroma Key)",
+     "uuid": "9524eaae-44a1-4d47-b47c-d61491d82f0b",
+     "id": "chroma_key_filter",
+     "versioned_id": "chroma_key_filter_v2",
+     "settings": {
+      "key_color_type": "green"
+     },
+     "mixers": 0,
+     "sync": 0,
+     "flags": 0,
+     "volume": 1.0,
+     "balance": 0.5,
+     "enabled": true,
+     "muted": false,
+     "push-to-mute": false,
+     "push-to-mute-delay": 0,
+     "push-to-talk": false,
+     "push-to-talk-delay": 0,
+     "hotkeys": {},
+     "deinterlace_mode": 0,
+     "deinterlace_field_order": 0,
+     "monitoring_type": 0,
+     "monitoring_enabled": false,
+     "private_settings": {}
+    },
+    {
+     "prev_ver": 553648131,
+     "name": "Appliquer un LUT",
+     "uuid": "5f5eb44f-9c4d-447d-8a0c-005b9582d07a",
+     "id": "clut_filter",
+     "versioned_id": "clut_filter",
+     "settings": {
+      "image_path": "@@MEDIAS@@/CH09/lut-chaude.cube",
+      "clut_amount": 0.5
+     },
+     "mixers": 0,
+     "sync": 0,
+     "flags": 0,
+     "volume": 1.0,
+     "balance": 0.5,
+     "enabled": true,
+     "muted": false,
+     "push-to-mute": false,
+     "push-to-mute-delay": 0,
+     "push-to-talk": false,
+     "push-to-talk-delay": 0,
+     "hotkeys": {},
+     "deinterlace_mode": 0,
+     "deinterlace_field_order": 0,
+     "monitoring_type": 0,
+     "monitoring_enabled": false,
+     "private_settings": {}
+    }
+   ]
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Lesvormgeving",
+   "uuid": "0c21a205-9d71-4569-b00b-d679c85cf731",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "id_counter": 2,
+    "custom_size": false,
+    "items": [
+     {
+      "name": "Lestitel",
+      "source_uuid": "e037ebd6-a54a-48b0-b920-cb4cf1eda20e",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 1,
+      "group_item_backup": false,
+      "pos": {
+       "x": 110.0,
+       "y": 62.0
+      },
+      "pos_rel": {
+       "x": -1.5740740299224854,
+       "y": -0.885185182094574
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Naamtitel",
+      "source_uuid": "89487038-f604-4402-924f-1f91a9b8ce46",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 2,
+      "group_item_backup": false,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "pos_rel": {
+       "x": -1.7777777910232544,
+       "y": -1.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "id": "fade_transition",
+       "versioned_id": "fade_transition",
+       "name": "Bandeau de nom Transition à l'affichage",
+       "transition": {},
+       "duration": 300
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     }
+    ]
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {
+    "OBSBasic.SelectScene": [],
+    "libobs.show_scene_item.1": [],
+    "libobs.hide_scene_item.1": [],
+    "libobs.show_scene_item.2": [],
+    "libobs.hide_scene_item.2": []
+   },
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Les — green screen",
+   "uuid": "8ee1ba9a-ced7-41f6-b440-16603a5f8a6f",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "id_counter": 3,
+    "custom_size": false,
+    "items": [
+     {
+      "name": "Lesachtergrond",
+      "source_uuid": "dbe7431f-8370-49c5-92c3-ee0daaa34019",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 1,
+      "group_item_backup": false,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "pos_rel": {
+       "x": -1.7777777910232544,
+       "y": -1.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Presentator (green screen)",
+      "source_uuid": "a89c3925-a66b-44e1-84e9-2f57bb6f1d01",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 300,
+      "crop_top": 0,
+      "crop_right": 300,
+      "crop_bottom": 0,
+      "id": 2,
+      "group_item_backup": false,
+      "pos": {
+       "x": 1240.0,
+       "y": 360.0
+      },
+      "pos_rel": {
+       "x": 0.5185185074806213,
+       "y": -0.3333333134651184
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Lesvormgeving",
+      "source_uuid": "0c21a205-9d71-4569-b00b-d679c85cf731",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 3,
+      "group_item_backup": false,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "pos_rel": {
+       "x": -1.7777777910232544,
+       "y": -1.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     }
+    ]
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {
+    "OBSBasic.SelectScene": [],
+    "libobs.show_scene_item.1": [],
+    "libobs.hide_scene_item.1": [],
+    "libobs.show_scene_item.2": [],
+    "libobs.hide_scene_item.2": [],
+    "libobs.show_scene_item.3": [],
+    "libobs.hide_scene_item.3": []
+   },
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Les — ronde webcam",
+   "uuid": "0e3e80fa-468d-410a-b169-ca825a088a2b",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "id_counter": 4,
+    "custom_size": false,
+    "items": [
+     {
+      "name": "Lesachtergrond",
+      "source_uuid": "dbe7431f-8370-49c5-92c3-ee0daaa34019",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 1,
+      "group_item_backup": false,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "pos_rel": {
+       "x": -1.7777777910232544,
+       "y": -1.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Webcam",
+      "source_uuid": "e4076f09-f6c3-47cb-b639-b58ee5662c93",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 0,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 280,
+      "crop_top": 0,
+      "crop_right": 280,
+      "crop_bottom": 0,
+      "id": 2,
+      "group_item_backup": false,
+      "pos": {
+       "x": 1565.0,
+       "y": 470.0
+      },
+      "pos_rel": {
+       "x": 1.1203703880310059,
+       "y": -0.12962961196899414
+      },
+      "scale": {
+       "x": 0.6669999957084656,
+       "y": 0.6669999957084656
+      },
+      "scale_rel": {
+       "x": 0.6669999957084656,
+       "y": 0.6669999957084656
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Ronde rand",
+      "source_uuid": "4a0b3c29-6f60-476f-856b-861272407bdd",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 0,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 3,
+      "group_item_backup": false,
+      "pos": {
+       "x": 1565.0,
+       "y": 470.0
+      },
+      "pos_rel": {
+       "x": 1.1203703880310059,
+       "y": -0.12962961196899414
+      },
+      "scale": {
+       "x": 0.4699999988079071,
+       "y": 0.4699999988079071
+      },
+      "scale_rel": {
+       "x": 0.4699999988079071,
+       "y": 0.4699999988079071
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Lesvormgeving",
+      "source_uuid": "0c21a205-9d71-4569-b00b-d679c85cf731",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 4,
+      "group_item_backup": false,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "pos_rel": {
+       "x": -1.7777777910232544,
+       "y": -1.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     }
+    ]
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {
+    "OBSBasic.SelectScene": [],
+    "libobs.show_scene_item.1": [],
+    "libobs.hide_scene_item.1": [],
+    "libobs.show_scene_item.2": [],
+    "libobs.hide_scene_item.2": [],
+    "libobs.show_scene_item.3": [],
+    "libobs.hide_scene_item.3": [],
+    "libobs.show_scene_item.4": [],
+    "libobs.hide_scene_item.4": []
+   },
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Naamtitel",
+   "uuid": "89487038-f604-4402-924f-1f91a9b8ce46",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "id_counter": 3,
+    "custom_size": false,
+    "items": [
+     {
+      "name": "Achtergrond naamtitel",
+      "source_uuid": "13e8fc75-0e50-4a6e-a7c4-6704ce935910",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 1,
+      "group_item_backup": false,
+      "pos": {
+       "x": 1236.0,
+       "y": 818.0
+      },
+      "pos_rel": {
+       "x": 0.5111111402511597,
+       "y": 0.5148148536682129
+      },
+      "scale": {
+       "x": 0.6000000238418579,
+       "y": 0.6000000238418579
+      },
+      "scale_rel": {
+       "x": 0.6000000238418579,
+       "y": 0.6000000238418579
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Naam",
+      "source_uuid": "a5e55dd5-9cff-4470-8ceb-bf0fa12c2583",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 2,
+      "group_item_backup": false,
+      "pos": {
+       "x": 1270.0,
+       "y": 828.0
+      },
+      "pos_rel": {
+       "x": 0.5740740895271301,
+       "y": 0.5333333015441895
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Functie",
+      "source_uuid": "198e2dc6-9a5d-43a7-ac41-db98c2b9e0d0",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 3,
+      "group_item_backup": false,
+      "pos": {
+       "x": 1270.0,
+       "y": 880.0
+      },
+      "pos_rel": {
+       "x": 0.5740740895271301,
+       "y": 0.6296296119689941
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     }
+    ]
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {
+    "OBSBasic.SelectScene": [],
+    "libobs.show_scene_item.1": [],
+    "libobs.hide_scene_item.1": [],
+    "libobs.show_scene_item.2": [],
+    "libobs.hide_scene_item.2": [],
+    "libobs.show_scene_item.3": [],
+    "libobs.hide_scene_item.3": []
+   },
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+   "private_settings": {}
+  }
+ ],
+ "groups": [],
+ "scene_order": [
+  {
+   "name": "Les — ronde webcam"
+  },
+  {
+   "name": "Les — green screen"
+  },
+  {
+   "name": "Lesvormgeving"
+  },
+  {
+   "name": "Naamtitel"
+  }
+ ],
+ "current_scene": "Les — ronde webcam",
+ "current_program_scene": "Les — ronde webcam",
+ "canvases": [],
+ "current_transition": "Vervagen",
+ "transition_duration": 300,
+ "transitions": [],
+ "quick_transitions": [
+  {
+   "name": "Knippen",
+   "duration": 300,
+   "hotkeys": [],
+   "id": 10,
+   "fade_to_black": false
+  },
+  {
+   "name": "Vervagen",
+   "duration": 300,
+   "hotkeys": [],
+   "id": 11,
+   "fade_to_black": false
+  },
+  {
+   "name": "Vervagen",
+   "duration": 300,
+   "hotkeys": [],
+   "id": 12,
+   "fade_to_black": true
+  }
+ ],
+ "saved_projectors": [],
+ "preview_locked": false,
+ "scaling_enabled": false,
+ "scaling_level": -4,
+ "scaling_off_x": 0.0,
+ "scaling_off_y": 0.0,
+ "virtual-camera": {
+  "type2": 3
+ },
+ "modules": {
+  "scripts-tool": [],
+  "output-timer": {
+   "streamTimerHours": 0,
+   "streamTimerMinutes": 0,
+   "streamTimerSeconds": 30,
+   "recordTimerHours": 0,
+   "recordTimerMinutes": 0,
+   "recordTimerSeconds": 30,
+   "autoStartStreamTimer": false,
+   "autoStartRecordTimer": false,
+   "pauseRecordTimer": true
+  },
+  "auto-scene-switcher": {
+   "interval": 300,
+   "non_matching_scene": "",
+   "switch_if_not_matching": false,
+   "active": false,
+   "switches": []
+  }
+ },
+ "resolution": {
+  "x": 1920,
+  "y": 1080
+ },
+ "version": 2
+}

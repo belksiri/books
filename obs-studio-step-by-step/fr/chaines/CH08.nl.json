@@ -1,0 +1,11 @@
+{
+  "_statut": "traduction, à relire par un locuteur natif",
+  "collection": "Stap voor stap — Video-instellingen",
+  "scene_demo": "Demo",
+  "source_video": "Demovideo",
+  "source_voix": "Stem",
+  "source_musique": "Muziek",
+  "dossier_enregistrements": "Opnames",
+  "obs:obs-transitions:CutTransition": "Knippen",
+  "obs:obs-transitions:FadeTransition": "Vervagen"
+}

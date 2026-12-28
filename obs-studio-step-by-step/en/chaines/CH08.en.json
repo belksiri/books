@@ -1,0 +1,11 @@
+{
+  "_statut": "traduction, à relire par un locuteur natif",
+  "collection": "Step by Step — Video settings",
+  "scene_demo": "Demo",
+  "source_video": "Demo video",
+  "source_voix": "Voice",
+  "source_musique": "Music",
+  "dossier_enregistrements": "Recordings",
+  "obs:obs-transitions:CutTransition": "Cut",
+  "obs:obs-transitions:FadeTransition": "Fade"
+}

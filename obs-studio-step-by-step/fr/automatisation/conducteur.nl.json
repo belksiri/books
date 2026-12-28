@@ -1,0 +1,16 @@
+{
+  "collection": "Stap voor stap — Automatiseren",
+  "accueil": "Welkom",
+  "texte_compte": "Aftellen",
+  "compte": 3,
+  "plan": [
+    {
+      "scene": "Demonstratie",
+      "duree_s": 20
+    },
+    {
+      "scene": "Einde",
+      "duree_s": 5
+    }
+  ]
+}

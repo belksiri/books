@@ -1,0 +1,35 @@
+{
+  "collection": "Step by Step — Show",
+  "etapes": [
+    {
+      "scene": "Opening",
+      "duree_s": 20,
+      "transition": "Fade"
+    },
+    {
+      "scene": "Presentation",
+      "duree_s": 120,
+      "transition": "Stinger"
+    },
+    {
+      "scene": "Demonstration",
+      "duree_s": 150,
+      "transition": "Fade"
+    },
+    {
+      "scene": "Guest",
+      "duree_s": 120,
+      "transition": "Fade"
+    },
+    {
+      "scene": "Conclusion",
+      "duree_s": 70,
+      "transition": "Fade"
+    },
+    {
+      "scene": "End of show",
+      "duree_s": 20,
+      "transition": "Stinger"
+    }
+  ]
+}

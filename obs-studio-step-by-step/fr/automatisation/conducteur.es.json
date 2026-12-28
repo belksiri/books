@@ -1,0 +1,16 @@
+{
+  "collection": "Paso a paso — Automatizar",
+  "accueil": "Bienvenida",
+  "texte_compte": "Cuenta atrás",
+  "compte": 3,
+  "plan": [
+    {
+      "scene": "Demostración",
+      "duree_s": 20
+    },
+    {
+      "scene": "Fin",
+      "duree_s": 5
+    }
+  ]
+}

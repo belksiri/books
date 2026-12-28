@@ -1,0 +1,305 @@
+{
+ "_note": "Catalogue du compagnon : une entrée par collection et par projet. Lu par installer_ressources.py, par les fiches des projets et par la page du compagnon. Les noms affichés dans OBS sont dans chaines/<groupe>.<langue>.json (clé « cle_nom »). Médias d'un projet : ceux que ses collections utilisent, plus « fichiers_supplementaires ».",
+ "collections": [
+  {
+   "id": "CH03-Demo",
+   "groupe": "CH03",
+   "chapitre": 3,
+   "fichier": "ch03-premier-enregistrement",
+   "cle_nom": "collection",
+   "usage": "Projet 1 et exercices 3.1 à 3.3",
+   "apres_import": [
+    "Dans « Capture d'écran macOS », choisissez la fenêtre de la page de démonstration (medias/CH03/demonstration.html ouverte dans votre navigateur)."
+   ]
+  },
+  {
+   "id": "PRJ-02",
+   "groupe": "GROUPE-B",
+   "chapitre": 4,
+   "fichier": "ch04-projet-02-construire",
+   "cle_nom": "collection_b",
+   "usage": "Projet 2 (corrigé) ; point de départ des exercices 4.1, 4.2, 5.1 et 5.2",
+   "apres_import": [
+    "Dans « Capture de la démo », choisissez la fenêtre de la page de démonstration."
+   ]
+  },
+  {
+   "id": "CH08-Demo",
+   "groupe": "CH08",
+   "chapitre": 8,
+   "fichier": "ch08-reglages-video",
+   "cle_nom": "collection",
+   "usage": "Projet 5 et exercices 8.1 à 8.3",
+   "apres_import": []
+  },
+  {
+   "id": "PRJ-04",
+   "groupe": "GROUPE-C",
+   "chapitre": 9,
+   "fichier": "ch09-projet-04-composer",
+   "cle_nom": "collection_prj04",
+   "usage": "Projet 4 (corrigé)",
+   "apres_import": []
+  },
+  {
+   "id": "EXR-CH10-001",
+   "groupe": "GROUPE-C",
+   "chapitre": 10,
+   "fichier": "ch10-exercice-10-1-realiser",
+   "cle_nom": "collection_exr1001",
+   "usage": "Exercices 10.1 et 10.2",
+   "apres_import": [
+    "Attribuez vous-même les raccourcis des cinq plans (exercice 10.1) : une collection ne contient pas de raccourcis."
+   ]
+  },
+  {
+   "id": "PRJ-03",
+   "groupe": "GROUPE-C",
+   "chapitre": 11,
+   "fichier": "ch11-projet-03-tutoriel",
+   "cle_nom": "collection_prj03",
+   "usage": "Projet 3 (corrigé) et exercice 11.1",
+   "apres_import": [
+    "Lancez d'abord le calculateur (python3 scripts/application_demonstration.py), puis choisissez sa fenêtre dans « Capture de l'application »."
+   ]
+  },
+  {
+   "id": "PRJ-08",
+   "groupe": "GROUPE-D",
+   "chapitre": 12,
+   "fichier": "ch12-projet-08-diffuser",
+   "cle_nom": "collection_d",
+   "usage": "Projet 8 et exercice 12.1",
+   "apres_import": [
+    "Lancez l'horloge (python3 scripts/horloge.py), puis choisissez sa fenêtre dans « Horloge ».",
+    "Réglez le service de diffusion vous-même (chapitre 12), ou importez le profil « Direct local » : une collection ne contient jamais de clé."
+   ]
+  },
+  {
+   "id": "PRJ-06",
+   "groupe": "GROUPE-D",
+   "chapitre": 13,
+   "fichier": "ch13-projets-06-07-studio",
+   "cle_nom": "collection_prj06",
+   "usage": "Projets 6 et 7, exercices 13.1 et 13.2",
+   "apres_import": [
+    "Pour le projet 7 : démarrez la caméra virtuelle, puis choisissez « OBS Virtual Camera » dans la source « Retour »."
+   ]
+  },
+  {
+   "id": "PRJ-09",
+   "groupe": "GROUPE-E",
+   "chapitre": 14,
+   "fichier": "ch14-projet-09-automatiser",
+   "cle_nom": "collection_e",
+   "usage": "Projet 9 et exercice 14.2",
+   "apres_import": []
+  },
+  {
+   "id": "EXR-CH15-001",
+   "groupe": "GROUPE-E",
+   "chapitre": 15,
+   "fichier": "ch15-exercice-15-1-a-reparer",
+   "cle_nom": "collection_defectueuse",
+   "usage": "Exercice 15.1 : collection volontairement défectueuse (cinq défauts)",
+   "apres_import": [
+    "La fenêtre « Fichiers manquants » qui s'ouvre fait partie de l'exercice. Pour la capture, lancez l'horloge (python3 scripts/horloge.py)."
+   ]
+  },
+  {
+   "id": "EXR-CH15-001-corrige",
+   "groupe": "GROUPE-E",
+   "chapitre": 15,
+   "fichier": "ch15-exercice-15-1-corrige",
+   "cle_nom": "collection_corrigee",
+   "usage": "Corrigé de l'exercice 15.1",
+   "apres_import": [
+    "Lancez l'horloge (python3 scripts/horloge.py), puis choisissez sa fenêtre dans « Capture de la démonstration »."
+   ]
+  },
+  {
+   "id": "PRJ-10",
+   "groupe": "GROUPE-E",
+   "chapitre": 16,
+   "fichier": "ch16-projet-10-emission",
+   "cle_nom": "collection_emission",
+   "usage": "Projet 10 (corrigé) ; exercice 15.2",
+   "apres_import": []
+  }
+ ],
+ "projets": [
+  {
+   "numero": 1,
+   "id": "PRJ-01",
+   "chapitre": 3,
+   "collections": [
+    "CH03-Demo"
+   ],
+   "profils": [
+    "PAP_Tutoriel_1080p30_x264",
+    "PAP_Tutoriel_1080p30_Apple"
+   ],
+   "outils": [
+    "scripts/verifier_enregistrement.py",
+    "scripts/fenetre_demonstration.py"
+   ],
+   "corrige": "corriges/CH03/corriges-CH03.md",
+   "fichiers_supplementaires": [
+    "medias/CH03/demonstration.html"
+   ]
+  },
+  {
+   "numero": 2,
+   "id": "PRJ-02",
+   "chapitre": 4,
+   "collections": [
+    "PRJ-02"
+   ],
+   "profils": [],
+   "outils": [],
+   "corrige": "corriges/CH04/corriges-CH04.md",
+   "fichiers_supplementaires": [
+    "medias/CH03/demonstration.html",
+    "medias/CH04/image-cible.fr.png",
+    "medias/CH04/image-cible-grille.fr.png",
+    "medias/CH04/image-cible.fr.json"
+   ]
+  },
+  {
+   "numero": 3,
+   "id": "PRJ-03",
+   "chapitre": 11,
+   "collections": [
+    "PRJ-03"
+   ],
+   "profils": [
+    "PAP_Tutoriel_1080p30_x264",
+    "PAP_Tutoriel_1080p30_Apple"
+   ],
+   "outils": [
+    "scripts/application_demonstration.py",
+    "scripts/verifier_publication.py",
+    "fiches/liste-controle-publication.fr.md"
+   ],
+   "corrige": "corriges/CH11/corriges-CH11.md",
+   "fichiers_supplementaires": [
+    "medias/CH11/application-demo.html"
+   ]
+  },
+  {
+   "numero": 4,
+   "id": "PRJ-04",
+   "chapitre": 9,
+   "collections": [
+    "PRJ-04"
+   ],
+   "profils": [],
+   "outils": [
+    "scripts/comparer_images.py"
+   ],
+   "corrige": "corriges/CH09/corriges-CH09.md",
+   "fichiers_supplementaires": [
+    "medias/CH09/image-cible-prj04.fr.png"
+   ]
+  },
+  {
+   "numero": 5,
+   "id": "PRJ-05",
+   "chapitre": 8,
+   "collections": [
+    "CH08-Demo"
+   ],
+   "profils": [
+    "PAP_Pistes_separees_x264"
+   ],
+   "outils": [
+    "scripts/verifier_pistes.py",
+    "scripts/verifier_enregistrement.py"
+   ],
+   "corrige": "corriges/CH08/corriges-CH08.md",
+   "fichiers_supplementaires": []
+  },
+  {
+   "numero": 6,
+   "id": "PRJ-06",
+   "chapitre": 13,
+   "collections": [
+    "PRJ-06"
+   ],
+   "profils": [],
+   "outils": [],
+   "corrige": "corriges/CH13/corriges-CH13.md",
+   "fichiers_supplementaires": []
+  },
+  {
+   "numero": 7,
+   "id": "PRJ-07",
+   "chapitre": 13,
+   "collections": [
+    "PRJ-06"
+   ],
+   "profils": [],
+   "outils": [],
+   "corrige": "corriges/CH13/corriges-CH13.md",
+   "fichiers_supplementaires": [
+    "medias/CH05/diapo-2.png"
+   ]
+  },
+  {
+   "numero": 8,
+   "id": "PRJ-08",
+   "chapitre": 12,
+   "collections": [
+    "PRJ-08"
+   ],
+   "profils": [
+    "PAP_Direct_local_Apple",
+    "PAP_Direct_local_x264"
+   ],
+   "outils": [
+    "serveur/mediamtx-livre.yml",
+    "scripts/horloge.py",
+    "scripts/verifier_direct.py",
+    "fiches/fiche-repetition-direct.fr.md"
+   ],
+   "corrige": "corriges/CH12/corriges-CH12.md",
+   "fichiers_supplementaires": []
+  },
+  {
+   "numero": 9,
+   "id": "PRJ-09",
+   "chapitre": 14,
+   "collections": [
+    "PRJ-09"
+   ],
+   "profils": [],
+   "outils": [
+    "automatisation/"
+   ],
+   "corrige": "corriges/CH14/corriges-CH14.md",
+   "fichiers_supplementaires": []
+  },
+  {
+   "numero": 10,
+   "id": "PRJ-10",
+   "chapitre": 16,
+   "collections": [
+    "PRJ-10"
+   ],
+   "profils": [
+    "PAP_Emission_4pistes_Apple",
+    "PAP_Emission_4pistes_x264",
+    "PAP_Direct_local_Apple",
+    "PAP_Direct_local_x264"
+   ],
+   "outils": [
+    "scripts/verifier_emission.py",
+    "automatisation/prj10_conducteur.py",
+    "automatisation/conducteur-emission.fr.json",
+    "serveur/mediamtx-livre.yml"
+   ],
+   "corrige": "corriges/CH16/corriges-CH16.md",
+   "fichiers_supplementaires": []
+  }
+ ]
+}

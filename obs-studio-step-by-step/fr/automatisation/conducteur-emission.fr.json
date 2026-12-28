@@ -1,0 +1,35 @@
+{
+  "collection": "Pas à pas — Émission",
+  "etapes": [
+    {
+      "scene": "Générique",
+      "duree_s": 20,
+      "transition": "Fondu"
+    },
+    {
+      "scene": "Présentation",
+      "duree_s": 120,
+      "transition": "Stinger"
+    },
+    {
+      "scene": "Démonstration",
+      "duree_s": 150,
+      "transition": "Fondu"
+    },
+    {
+      "scene": "Invité",
+      "duree_s": 120,
+      "transition": "Fondu"
+    },
+    {
+      "scene": "Conclusion",
+      "duree_s": 70,
+      "transition": "Fondu"
+    },
+    {
+      "scene": "Fin de l'émission",
+      "duree_s": 20,
+      "transition": "Stinger"
+    }
+  ]
+}

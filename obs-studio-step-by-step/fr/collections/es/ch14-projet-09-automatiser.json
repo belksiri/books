@@ -1,0 +1,702 @@
+{
+ "name": "Paso a paso — Automatizar",
+ "sources": [
+  {
+   "prev_ver": 553648131,
+   "name": "Fondo de bienvenida",
+   "uuid": "aa26add6-7a37-4894-b4a7-435e55b43b4f",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "@@MEDIAS@@/CH04/fond-accueil.png"
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Título",
+   "uuid": "474e345b-7298-46eb-86b8-ac7a91e26657",
+   "id": "text_ft2_source",
+   "versioned_id": "text_ft2_source_v2",
+   "settings": {
+    "text": "Demostración automatizada",
+    "font": {
+     "face": "DejaVu Sans",
+     "flags": 1,
+     "size": 96,
+     "style": "Bold"
+    },
+    "drop_shadow": true,
+    "color1": 4294967295,
+    "color2": 4294967295
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Cuenta atrás",
+   "uuid": "197d0472-d636-42ea-9e84-d8ec9fa8e293",
+   "id": "text_ft2_source",
+   "versioned_id": "text_ft2_source_v2",
+   "settings": {
+    "text": "3",
+    "font": {
+     "face": "DejaVu Sans",
+     "flags": 1,
+     "size": 220,
+     "style": "Bold"
+    },
+    "drop_shadow": true,
+    "color1": 4294967295,
+    "color2": 4294967295
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Vídeo de demostración",
+   "uuid": "ad6b2c8f-6609-41ab-ae3a-314cfc5ee5a8",
+   "id": "ffmpeg_source",
+   "versioned_id": "ffmpeg_source",
+   "settings": {
+    "local_file": "@@MEDIAS@@/CH08/demo-ch08-1080p60-20s.mp4",
+    "looping": true
+   },
+   "mixers": 255,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {
+    "libobs.mute": [],
+    "libobs.unmute": [],
+    "libobs.monitor-on": [],
+    "libobs.monitor-off": [],
+    "libobs.push-to-mute": [],
+    "libobs.push-to-talk": [],
+    "MediaSource.Restart": [],
+    "MediaSource.Play": [],
+    "MediaSource.Pause": [],
+    "MediaSource.Stop": []
+   },
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Fondo de fin",
+   "uuid": "e0216052-9f69-44f8-9f8f-c6871b1168c2",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "@@MEDIAS@@/CH04/fond-fin.png"
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Texto de fin",
+   "uuid": "811dc1c9-1222-4c24-8744-ac259637ae55",
+   "id": "text_ft2_source",
+   "versioned_id": "text_ft2_source_v2",
+   "settings": {
+    "text": "Fin de la demostración",
+    "font": {
+     "face": "DejaVu Sans",
+     "flags": 1,
+     "size": 96,
+     "style": "Bold"
+    },
+    "drop_shadow": true,
+    "color1": 4294967295,
+    "color2": 4294967295
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Bienvenida",
+   "uuid": "a02d8062-66c2-4820-8c24-72e8e9e20089",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "id_counter": 3,
+    "custom_size": false,
+    "items": [
+     {
+      "name": "Fondo de bienvenida",
+      "source_uuid": "aa26add6-7a37-4894-b4a7-435e55b43b4f",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 1,
+      "group_item_backup": false,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "pos_rel": {
+       "x": -1.7777777910232544,
+       "y": -1.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "bounds_rel": {
+       "x": 3.555555582046509,
+       "y": 2.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Título",
+      "source_uuid": "474e345b-7298-46eb-86b8-ac7a91e26657",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 0,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 2,
+      "group_item_backup": false,
+      "pos": {
+       "x": 960.0,
+       "y": 380.0
+      },
+      "pos_rel": {
+       "x": 0.0,
+       "y": -0.29629629850387573
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Cuenta atrás",
+      "source_uuid": "197d0472-d636-42ea-9e84-d8ec9fa8e293",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 0,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 3,
+      "group_item_backup": false,
+      "pos": {
+       "x": 960.0,
+       "y": 640.0
+      },
+      "pos_rel": {
+       "x": 0.0,
+       "y": 0.18518519401550293
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     }
+    ]
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {
+    "OBSBasic.SelectScene": [],
+    "libobs.show_scene_item.1": [],
+    "libobs.hide_scene_item.1": [],
+    "libobs.show_scene_item.2": [],
+    "libobs.hide_scene_item.2": [],
+    "libobs.show_scene_item.3": [],
+    "libobs.hide_scene_item.3": []
+   },
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Demostración",
+   "uuid": "cff6010f-0b14-4a9f-baae-beecd36c0711",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "id_counter": 1,
+    "custom_size": false,
+    "items": [
+     {
+      "name": "Vídeo de demostración",
+      "source_uuid": "ad6b2c8f-6609-41ab-ae3a-314cfc5ee5a8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 1,
+      "group_item_backup": false,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "pos_rel": {
+       "x": -1.7777777910232544,
+       "y": -1.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "bounds_rel": {
+       "x": 3.555555582046509,
+       "y": 2.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     }
+    ]
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {
+    "OBSBasic.SelectScene": [],
+    "libobs.show_scene_item.1": [],
+    "libobs.hide_scene_item.1": []
+   },
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 553648131,
+   "name": "Fin",
+   "uuid": "ca8897d1-f54a-429c-927f-c8308fe160af",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "id_counter": 2,
+    "custom_size": false,
+    "items": [
+     {
+      "name": "Fondo de fin",
+      "source_uuid": "e0216052-9f69-44f8-9f8f-c6871b1168c2",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 1,
+      "group_item_backup": false,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "pos_rel": {
+       "x": -1.7777777910232544,
+       "y": -1.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "bounds_rel": {
+       "x": 3.555555582046509,
+       "y": 2.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     },
+     {
+      "name": "Texto de fin",
+      "source_uuid": "811dc1c9-1222-4c24-8744-ac259637ae55",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "scale_ref": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "align": 0,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 2,
+      "group_item_backup": false,
+      "pos": {
+       "x": 960.0,
+       "y": 500.0
+      },
+      "pos_rel": {
+       "x": 0.0,
+       "y": -0.07407408952713013
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "scale_rel": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "bounds_rel": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "show_transition": {
+       "duration": 0
+      },
+      "hide_transition": {
+       "duration": 0
+      },
+      "private_settings": {}
+     }
+    ]
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {
+    "OBSBasic.SelectScene": [],
+    "libobs.show_scene_item.1": [],
+    "libobs.hide_scene_item.1": [],
+    "libobs.show_scene_item.2": [],
+    "libobs.hide_scene_item.2": []
+   },
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "monitoring_enabled": false,
+   "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+   "private_settings": {}
+  }
+ ],
+ "groups": [],
+ "scene_order": [
+  {
+   "name": "Bienvenida"
+  },
+  {
+   "name": "Demostración"
+  },
+  {
+   "name": "Fin"
+  }
+ ],
+ "current_scene": "Bienvenida",
+ "current_program_scene": "Bienvenida",
+ "canvases": [],
+ "current_transition": "Desvanecimiento",
+ "transition_duration": 300,
+ "transitions": [],
+ "quick_transitions": [
+  {
+   "name": "Corte",
+   "duration": 300,
+   "hotkeys": [],
+   "id": 10,
+   "fade_to_black": false
+  },
+  {
+   "name": "Desvanecimiento",
+   "duration": 300,
+   "hotkeys": [],
+   "id": 11,
+   "fade_to_black": false
+  },
+  {
+   "name": "Desvanecimiento",
+   "duration": 300,
+   "hotkeys": [],
+   "id": 12,
+   "fade_to_black": true
+  }
+ ],
+ "saved_projectors": [],
+ "preview_locked": false,
+ "scaling_enabled": false,
+ "scaling_level": -6,
+ "scaling_off_x": 0.0,
+ "scaling_off_y": 0.0,
+ "virtual-camera": {
+  "type2": 3
+ },
+ "resolution": {
+  "x": 1920,
+  "y": 1080
+ },
+ "version": 2
+}

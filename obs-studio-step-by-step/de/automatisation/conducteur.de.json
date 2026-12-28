@@ -1,0 +1,16 @@
+{
+  "collection": "Schritt für Schritt — Automatisieren",
+  "accueil": "Begrüßung",
+  "texte_compte": "Countdown",
+  "compte": 3,
+  "plan": [
+    {
+      "scene": "Vorführung",
+      "duree_s": 20
+    },
+    {
+      "scene": "Ende",
+      "duree_s": 5
+    }
+  ]
+}
